@@ -1,0 +1,152 @@
+{
+  "outcome": "success",
+  "facts": {
+    "responsible": "Priya",
+    "format": "numbered memo"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {
+      "responsible": "Priya",
+      "format": "numbered memo"
+    }
+  },
+  "evidence_ids": [],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "df0f7931-7139-4b7e-8873-fd5612d358b6",
+      "ts": "2026-12-29T20:59:29.055419Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "85409b83-0a62-4a1d-a024-acad447c96d0",
+      "ts": "2026-12-29T20:59:29.057419Z",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": [
+          {
+            "status": "applied",
+            "type": "session"
+          },
+          {
+            "status": "applied",
+            "type": "session"
+          },
+          {
+            "status": "applied",
+            "type": "restart"
+          }
+        ]
+      }
+    },
+    {
+      "id": "798800ce-af3b-4d5b-8ab2-9d5c34c14c6d",
+      "ts": "2026-12-29T20:59:29.066660Z",
+      "type": "worker.restart",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "source": "memory"
+      }
+    },
+    {
+      "id": "a25d153f-3115-467d-9500-44b2ef855006",
+      "ts": "2026-12-29T20:59:29.068662Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "316f4939-9b1e-435b-a864-fc236825f761",
+      "ts": "2026-12-29T20:59:29.071663Z",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "SingleToolPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "badce7c4-8c9e-494e-806b-011c7cda5e81",
+      "ts": "2026-12-29T20:59:29.078087Z",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "work",
+      "inputs": {
+        "capability": "work",
+        "tool": "search_documents"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "676eac60-060f-493d-9cd5-9ce0ed51133f",
+      "ts": "2026-12-29T20:59:29.080086Z",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "work",
+      "inputs": {},
+      "outputs": {
+        "count": 0
+      }
+    },
+    {
+      "id": "5b60a922-8d0e-46e1-a337-d71525797cf9",
+      "ts": "2026-12-29T20:59:29.084608Z",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "952f0071-8064-46dc-b277-bfad134edecf",
+      "ts": "2026-12-29T20:59:29.953172Z",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 3,
+    "input_tokens": 73,
+    "output_tokens": 18,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 0.9233446999860462,
+    "cost": null
+  }
+}

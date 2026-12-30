@@ -1,0 +1,272 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-03-11"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {
+      "fee": "8000",
+      "hearing": "2027-03-11"
+    },
+    "artifacts": {
+      "summary": {
+        "hearing": "2027-03-11",
+        "depends_on": [
+          "hearing"
+        ]
+      },
+      "checklist": {
+        "items": [
+          "contract"
+        ],
+        "version": 1
+      }
+    }
+  },
+  "evidence_ids": [
+    "new"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "42c5cb73-aefb-4399-93c3-bff405f091c1",
+      "ts": "2026-12-29 22:56:42.714181+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "df6c20c0-4193-4b4a-af4f-7386a14e7157",
+      "ts": "2026-12-29 22:56:42.725662+00:00",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": []
+      }
+    },
+    {
+      "id": "0cf6cb3c-c575-4cc8-9a51-475dc3b37e5c",
+      "ts": "2026-12-29 22:56:42.748232+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "88419c1d-90e9-408d-aa87-895af0dbb26d",
+      "ts": "2026-12-29 22:56:42.758745+00:00",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "hearing_summary",
+          "checklist"
+        ]
+      }
+    },
+    {
+      "id": "f37a821c-a62f-451f-b8e9-391b4abd311b",
+      "ts": "2026-12-29 22:56:42.793897+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "hearing_summary",
+      "inputs": {
+        "capability": "hearing",
+        "tool": "read_document"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "077bea64-d7b5-49ea-b0fc-771a36f17f7a",
+      "ts": "2026-12-29 22:56:42.803283+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "507d3a2a-0ebc-4e56-9be7-43c3cadc704a",
+      "ts": "2026-12-29 22:56:42.811618+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "c5a71b34-68b2-4fe7-9a85-ae634fbb38d3",
+      "ts": "2026-12-29 22:56:42.818139+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "hearing_summary",
+      "inputs": {},
+      "outputs": {
+        "count": 1
+      }
+    },
+    {
+      "id": "6e1905a6-596e-4c3a-879b-463118e74dd6",
+      "ts": "2026-12-29 22:56:42.846223+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "checklist",
+      "inputs": {
+        "capability": "checklist",
+        "tool": "read_document"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "8764b007-8ca2-4a76-8250-442d0ec995c0",
+      "ts": "2026-12-29 22:56:42.856272+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "d7f1c490-7e57-4c96-bb29-ff80c241617a",
+      "ts": "2026-12-29 22:56:42.868730+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "3590b3b2-0948-4388-b2c3-01844c3da653",
+      "ts": "2026-12-29 22:56:42.885788+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "c14a3221-5b48-4ddd-92bd-e32656953aef",
+      "ts": "2026-12-29 22:56:42.907202+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "checklist",
+      "inputs": {},
+      "outputs": {
+        "count": 1
+      }
+    },
+    {
+      "id": "62595c80-3eac-4a5f-b2bb-eefcf967ff85",
+      "ts": "2026-12-29 22:56:42.929092+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "af2ff44d-7324-493f-b57f-4586e37a110f",
+      "ts": "2026-12-29 22:56:42.939111+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "33e13e71-6c9d-4d40-8de6-7f10cb28e431",
+      "ts": "2026-12-29 22:56:42.951077+00:00",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "136e6a96-adbb-47fd-9452-1ec87ec7e293",
+      "ts": "2026-12-29 23:12:55.354701+00:00",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 9,
+    "tool_calls": 8,
+    "input_tokens": 76,
+    "output_tokens": 91,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 972.7649130999926,
+    "cost": null
+  }
+}

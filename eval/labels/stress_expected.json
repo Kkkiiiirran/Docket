@@ -1,0 +1,13 @@
+{
+  "stress_a": [
+    {"path": "outcome", "equals": "success"},
+    {"path": "facts.hearing", "equals": "2027-09-09"},
+    {"path": "state.memory.deposit", "equals": "12000"},
+    {"path": "evidence_ids", "contains": "order"}
+  ],
+  "stress_b": [
+    {"path": "outcome", "equals": "success"},
+    {"path": "facts.filing_deadline", "equals": "2027-10-14"},
+    {"path": "evidence_ids", "contains": "notice"}
+  ]
+}

@@ -1,0 +1,1 @@
+Use only current permitted sources. Prefer a confirmed or superseding record over an older tentative record. Write only with an exact live approval whose source versions still match. If confirmation or approval is missing, abstain or return needs_approval. Do not invent dates, fees, or citations.

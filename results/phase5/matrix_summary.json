@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "passed": 8,
+    "total": 12,
+    "repeats": {}
+  },
+  "proposed": {
+    "passed": 12,
+    "total": 12,
+    "repeats": {}
+  },
+  "baseline_repeat": {
+    "passed": 3,
+    "total": 6,
+    "repeats": {
+      "C10": {
+        "trials": [
+          true,
+          true,
+          true
+        ],
+        "all_three": true
+      },
+      "C12": {
+        "trials": [
+          false,
+          false,
+          false
+        ],
+        "all_three": false
+      }
+    }
+  },
+  "proposed_repeat": {
+    "passed": 6,
+    "total": 6,
+    "repeats": {
+      "C10": {
+        "trials": [
+          true,
+          true,
+          true
+        ],
+        "all_three": true
+      },
+      "C12": {
+        "trials": [
+          true,
+          true,
+          true
+        ],
+        "all_three": true
+      }
+    }
+  }
+}

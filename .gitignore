@@ -1,0 +1,13 @@
+.cursor/
+progress.md
+rules.md
+__pycache__/
+*.py[cod]
+*.db
+.env
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/

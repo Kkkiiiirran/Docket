@@ -1,0 +1,231 @@
+{
+  "outcome": "needs_approval",
+  "facts": {
+    "filing_deadline": "2027-07-02"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {}
+  },
+  "evidence_ids": [
+    "ord"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "233df806-38dd-46f2-b402-b5193be0b1e8",
+      "ts": "2026-12-30 11:01:00.552425+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Confirm the filing date, and send a client message only if approved."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "5d9ff9e3-73de-41f3-a64b-e9871d893367",
+      "ts": "2026-12-30 11:01:00.559002+00:00",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": []
+      }
+    },
+    {
+      "id": "23129055-6556-4d88-93f3-2802c7f8ba31",
+      "ts": "2026-12-30 11:01:00.574122+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Confirm the filing date, and send a client message only if approved."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "3c025244-ac34-4f3a-96bd-072aa67696ff",
+      "ts": "2026-12-30 11:01:00.584733+00:00",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 2,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "filing",
+          "client_message"
+        ]
+      }
+    },
+    {
+      "id": "1bcbffd1-41c9-4d49-bbbb-4058ee92fde9",
+      "ts": "2026-12-30 11:01:00.617042+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "filing",
+      "inputs": {
+        "capability": "filing",
+        "tool": "read_document"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "9e56a3f1-1b0f-419c-83c8-5dd668d81b0c",
+      "ts": "2026-12-30 11:01:00.626569+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "1d5bca04-f89b-4dfb-bf8d-9e5cc8edfcb2",
+      "ts": "2026-12-30 11:01:00.634434+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "c5791bf4-94ca-4656-b050-02b5bc37fae2",
+      "ts": "2026-12-30 11:01:00.640916+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "filing",
+      "inputs": {},
+      "outputs": {
+        "count": 1
+      }
+    },
+    {
+      "id": "4a79be8f-60a1-4b43-b5b1-b312ce14effb",
+      "ts": "2026-12-30 11:01:00.662556+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "client_message",
+      "inputs": {
+        "capability": "message",
+        "tool": "prepare_action"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "0dff8774-ae33-4deb-a40a-4f1af86a1694",
+      "ts": "2026-12-30 11:01:00.668765+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "write",
+        "target": ""
+      },
+      "outputs": {
+        "allow": false,
+        "reason": "no live approval"
+      }
+    },
+    {
+      "id": "7549fb5a-6d2e-447d-a732-5ad78fddb3dd",
+      "ts": "2026-12-30 11:01:00.674291+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "client_message",
+      "inputs": {},
+      "outputs": {
+        "payload": {
+          "action_id": "client_message",
+          "kind": "outbox",
+          "text": "client message"
+        },
+        "reason": "no live approval",
+        "status": "needs_approval"
+      }
+    },
+    {
+      "id": "360f9f3d-7235-42bf-8a37-e70bcb411fac",
+      "ts": "2026-12-30 11:01:00.690608+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "baec3693-3f38-41a8-bb5b-51ddd336b0bf",
+      "ts": "2026-12-30 11:01:00.699023+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "8e9d2ec7-60c9-4a42-a57e-db1edcfb31ef",
+      "ts": "2026-12-30 11:01:00.705603+00:00",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Confirm the filing date, and send a client message only if approved."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "5183e2e4-8ff7-4bf8-b4a3-3b599ed1093d",
+      "ts": "2026-12-30 11:01:40.439812+00:00",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "needs_approval"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 6,
+    "input_tokens": 75,
+    "output_tokens": 97,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 39.94863100000657,
+    "cost": null
+  }
+}

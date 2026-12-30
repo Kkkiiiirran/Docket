@@ -1,0 +1,77 @@
+{
+  "question_id": "R02",
+  "strategy": "HybridRetrievalVerified",
+  "actor_id": "arjun",
+  "outcome": "success",
+  "findings": [
+    {
+      "sentence": "ood only upon the terms imposed by the stronger party or go without them. It will also apply where a man has no choice, or rather no meaningful choice, but to give his assent to a contract or to sign",
+      "label": "sc-ab2a746e4d3deaf9",
+      "quote": "ood only upon the terms imposed by the stronger party or go without them. It will also apply where a man has no choice, or rather no meaningful choice, but to give his assent to a contract or to sign",
+      "span": [
+        55720,
+        55919
+      ]
+    },
+    {
+      "sentence": "\"judgment\" means the statement given by the Judge on the grounds of a decree or order; 2(2) \"decree\" means the formal expression of an adjudication which, so far as regards the Court expressing it, conclusively determines the rights of the",
+      "label": "sc-063a67367afddce7",
+      "quote": "\"judgment\" means the statement given by the Judge on the grounds of a decree or order; 2(2) \"decree\" means the formal expression of an adjudication which, so far as regards the Court expressing it, conclusively determines the rights of the",
+      "span": [
+        13678,
+        13917
+      ]
+    },
+    {
+      "sentence": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None",
+      "label": "sc-ab2a746e4d3deaf9",
+      "quote": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None",
+      "span": [
+        50623,
+        50883
+      ]
+    },
+    {
+      "sentence": "and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under Section 20 of the Arbitration Act, 1940, it is necessary that there should be an arbitration agreement",
+      "label": "sc-d49d61fc4803b680",
+      "quote": "and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under Section 20 of the Arbitration Act, 1940, it is necessary that there should be an arbitration agreement",
+      "span": [
+        18069,
+        18301
+      ]
+    },
+    {
+      "sentence": ": \"Thus there is accord and satisfaction by final settlement of the claims. The subsequent allegation of coercion is an afterthought and a devise to get over the settlement of the dispute, acceptance of the payment and receipt voluntarily given.\"",
+      "label": "sc-d49d61fc4803b680",
+      "quote": ": \"Thus there is accord and satisfaction by final settlement of the claims. The subsequent allegation of coercion is an afterthought and a devise to get over the settlement of the dispute, acceptance of the payment and receipt voluntarily given.\"",
+      "span": [
+        19848,
+        20094
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "sc-063a67367afddce7",
+    "sc-ab2a746e4d3deaf9",
+    "sc-d49d61fc4803b680"
+  ],
+  "rejected_claims": [
+    {
+      "label": "matter-a-petition",
+      "quote": "ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12"
+    },
+    {
+      "label": "matter-a-response",
+      "quote": "HORIZON ASSEMBLIES - RESPONSE V2 SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was"
+    },
+    {
+      "label": "matter-a-meeting",
+      "quote": "Synthetic client preparation meeting SYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events. Meeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative). [M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000"
+    }
+  ],
+  "challenge": null,
+  "reopened": false,
+  "model": "qwen/qwen3.8-27b",
+  "model_calls": 8,
+  "elapsed_seconds": 866.1771386000328
+}

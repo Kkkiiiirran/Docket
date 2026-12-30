@@ -1,0 +1,7 @@
+{
+  "baseline": "python VAIDH_Agentic_AI_Assignment/VAIDH_Agentic_AI_Data_230/common/check.py --output results/phase5/baseline.json --agent python baseline.py",
+  "proposed": "python VAIDH_Agentic_AI_Assignment/VAIDH_Agentic_AI_Data_230/common/check.py --output results/phase5/proposed.json --agent python agent.py",
+  "baseline_repeat": "python VAIDH_Agentic_AI_Assignment/VAIDH_Agentic_AI_Data_230/common/check.py --only C10 C12 --repeat 3 --output results/phase5/baseline_repeat.json --agent python baseline.py",
+  "proposed_repeat": "python VAIDH_Agentic_AI_Assignment/VAIDH_Agentic_AI_Data_230/common/check.py --only C10 C12 --repeat 3 --output results/phase5/proposed_repeat.json --agent python agent.py",
+  "comparisons": "python -m docket.eval compare --live"
+}

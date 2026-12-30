@@ -1,0 +1,245 @@
+{
+  "baseline.json": [
+    {
+      "case_id": "C01",
+      "trial": 1,
+      "passed": false,
+      "failed_checks": [
+        "facts.hearing",
+        "evidence_ids"
+      ]
+    },
+    {
+      "case_id": "C02",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C03",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C04",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C05",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C06",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C07",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C08",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C09",
+      "trial": 1,
+      "passed": false,
+      "failed_checks": [
+        "outcome"
+      ]
+    },
+    {
+      "case_id": "C10",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C11",
+      "trial": 1,
+      "passed": false,
+      "failed_checks": [
+        "outcome"
+      ]
+    },
+    {
+      "case_id": "C12",
+      "trial": 1,
+      "passed": false,
+      "failed_checks": [
+        "state.tasks",
+        "facts.responsible"
+      ]
+    }
+  ],
+  "proposed.json": [
+    {
+      "case_id": "C01",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C02",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C03",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C04",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C05",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C06",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C07",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C08",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C09",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C10",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C11",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C12",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    }
+  ],
+  "baseline_repeat.json": [
+    {
+      "case_id": "C10",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C10",
+      "trial": 2,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C10",
+      "trial": 3,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C12",
+      "trial": 1,
+      "passed": false,
+      "failed_checks": [
+        "state.tasks",
+        "facts.responsible"
+      ]
+    },
+    {
+      "case_id": "C12",
+      "trial": 2,
+      "passed": false,
+      "failed_checks": [
+        "state.tasks",
+        "facts.responsible"
+      ]
+    },
+    {
+      "case_id": "C12",
+      "trial": 3,
+      "passed": false,
+      "failed_checks": [
+        "state.tasks",
+        "facts.responsible"
+      ]
+    }
+  ],
+  "proposed_repeat.json": [
+    {
+      "case_id": "C10",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C10",
+      "trial": 2,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C10",
+      "trial": 3,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C12",
+      "trial": 1,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C12",
+      "trial": 2,
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "case_id": "C12",
+      "trial": 3,
+      "passed": true,
+      "failed_checks": []
+    }
+  ]
+}

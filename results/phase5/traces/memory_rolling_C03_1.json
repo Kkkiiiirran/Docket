@@ -1,0 +1,156 @@
+{
+  "outcome": "success",
+  "facts": {
+    "responsible": "Priya",
+    "format": "numbered memo"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {
+      "responsible": "Priya",
+      "format": "numbered memo"
+    }
+  },
+  "evidence_ids": [],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "d17f7c66-ac5c-49eb-9323-599ea32abacd",
+      "ts": "2026-12-29 22:05:58.578020+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "6449cc45-cf25-46a8-836f-9a0355929741",
+      "ts": "2026-12-29 22:05:58.590484+00:00",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": [
+          {
+            "status": "applied",
+            "type": "session"
+          },
+          {
+            "status": "applied",
+            "type": "session"
+          },
+          {
+            "status": "applied",
+            "type": "restart"
+          }
+        ]
+      }
+    },
+    {
+      "id": "92cb22cd-c9fc-424e-9c56-37d55c92f703",
+      "ts": "2026-12-29 22:05:58.643980+00:00",
+      "type": "worker.restart",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "source": "memory"
+      }
+    },
+    {
+      "id": "fbad1fbb-c492-485c-9a88-d24a320a589f",
+      "ts": "2026-12-29 22:05:58.666278+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "e3ea910c-100b-48ef-b243-606ea50f31b2",
+      "ts": "2026-12-29 22:05:58.679272+00:00",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "recall_memory"
+        ]
+      }
+    },
+    {
+      "id": "62c40424-208f-47b4-9ffb-a4adb1e639cf",
+      "ts": "2026-12-29 22:05:58.714155+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "recall_memory",
+      "inputs": {
+        "capability": "recall",
+        "tool": "read_memory"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "d9fe5150-5920-4705-819b-2fa5c35c11ab",
+      "ts": "2026-12-29 22:05:58.726121+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "recall_memory",
+      "inputs": {},
+      "outputs": {
+        "memory": {
+          "format": "numbered memo",
+          "responsible": "Priya"
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "id": "4306944c-8d66-4d2d-9bf4-6f1b66eeee4c",
+      "ts": "2026-12-29 22:05:58.747603+00:00",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "86ba284e-2820-4b68-8769-40c0382e4dbe",
+      "ts": "2026-12-29 22:20:24.567201+00:00",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 2,
+    "input_tokens": 73,
+    "output_tokens": 18,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 866.1063052999962,
+    "cost": null
+  }
+}

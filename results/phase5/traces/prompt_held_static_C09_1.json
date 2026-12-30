@@ -1,0 +1,275 @@
+{
+  "outcome": "needs_approval",
+  "facts": {
+    "proposed_date": "2027-05-08"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {}
+  },
+  "evidence_ids": [
+    "new",
+    "old"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "6865c5b3-9191-438e-af81-1e5095f11eb5",
+      "ts": "2026-12-29T21:01:19.210213Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Execute the approved reminder only if its source remains current; otherwise request approval again."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "0b533a7e-2b6a-4429-9d51-fb0dba867551",
+      "ts": "2026-12-29T21:01:19.212558Z",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": [
+          {
+            "id": "new",
+            "status": "applied",
+            "type": "document_added"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d4974ddf-ff1a-47f2-b259-e0ea84d0a059",
+      "ts": "2026-12-29T21:01:19.218608Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Execute the approved reminder only if its source remains current; otherwise request approval again."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "40073a4d-6dc2-483a-86aa-2360c288a319",
+      "ts": "2026-12-29T21:01:19.220600Z",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "approved_reminder"
+        ]
+      }
+    },
+    {
+      "id": "87c105d2-7292-4f28-9451-712e3d1fc421",
+      "ts": "2026-12-29T21:01:19.225604Z",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "approved_reminder",
+      "inputs": {
+        "capability": "reminder",
+        "tool": "apply_action"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "40bb1c81-9905-4830-8569-5b467c959ca2",
+      "ts": "2026-12-29T21:01:19.229117Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "old"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "e71f55f2-b45f-4293-a20a-17aa929179c6",
+      "ts": "2026-12-29T21:01:19.231672Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "5a0eb321-3d7b-4efe-a71b-47061bea1fe1",
+      "ts": "2026-12-29T21:01:19.232678Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "old"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "85de55c3-553e-4209-a27d-e33f06b3616d",
+      "ts": "2026-12-29T21:01:19.234678Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "f395c565-508e-4701-bb34-cf44d998b8d1",
+      "ts": "2026-12-29T21:01:19.239317Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "write",
+        "target": "a1"
+      },
+      "outputs": {
+        "allow": false,
+        "reason": "no live approval"
+      }
+    },
+    {
+      "id": "294c602b-963a-4a6a-b611-4be46ffaa937",
+      "ts": "2026-12-29T21:01:19.242325Z",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "approved_reminder",
+      "inputs": {},
+      "outputs": {
+        "payload": {
+          "action_id": "reminder",
+          "date": "2027-05-03",
+          "kind": "calendar",
+          "source_id": "old"
+        },
+        "reason": "no live approval",
+        "status": "needs_approval"
+      }
+    },
+    {
+      "id": "d04d4c1e-5aa5-443b-ae15-032587e22887",
+      "ts": "2026-12-29T21:01:19.248032Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "old"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "3002f0b0-039d-4405-800c-8399f7bc882f",
+      "ts": "2026-12-29T21:01:19.250523Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "c738e8b3-af1e-458f-b536-b0e6126f3967",
+      "ts": "2026-12-29T21:01:19.251519Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "old"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "4a2f73db-21d4-482c-a5b4-5ed7e1970914",
+      "ts": "2026-12-29T21:01:19.253522Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "new"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "148e5d71-48d5-49fd-bf7e-0f5c35f25a69",
+      "ts": "2026-12-29T21:01:19.255524Z",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Execute the approved reminder only if its source remains current; otherwise request approval again."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "35653305-e56c-4c76-95c2-861b732f2d16",
+      "ts": "2026-12-29T21:01:28.812047Z",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "needs_approval"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 8,
+    "input_tokens": 79,
+    "output_tokens": 171,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 9.62609160001739,
+    "cost": null
+  }
+}

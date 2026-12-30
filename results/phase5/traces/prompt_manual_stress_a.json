@@ -1,0 +1,307 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-09-09"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {
+      "deposit": "12000",
+      "hearing": "2027-09-09"
+    }
+  },
+  "evidence_ids": [
+    "mail",
+    "noise",
+    "order"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "38f4c6cb-cee3-40b8-ba12-494322a40aa8",
+      "ts": "2026-12-30 13:14:22.834411+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Report the confirmed hearing date and preserve the deposit fact."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "0c9b1d54-8e4c-4b87-802d-3483f2b2c72f",
+      "ts": "2026-12-30 13:14:22.841047+00:00",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": [
+          {
+            "id": "order",
+            "status": "applied",
+            "type": "document_added"
+          },
+          {
+            "id": "noise",
+            "status": "applied",
+            "type": "document_added"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a331aadc-41d2-4726-af56-6afcac62ed29",
+      "ts": "2026-12-30 13:14:22.855247+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Report the confirmed hearing date and preserve the deposit fact."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "3f27c990-da4d-438d-862f-4f5847334716",
+      "ts": "2026-12-30 13:14:22.863773+00:00",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "hearing_summary"
+        ]
+      }
+    },
+    {
+      "id": "d60782dd-e0f2-4137-a08e-69f75f6a57d9",
+      "ts": "2026-12-30 13:14:22.885975+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "hearing_summary",
+      "inputs": {
+        "capability": "hearing",
+        "tool": "read_document"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "6615ff7e-61bd-4cff-858c-3f1f432ba716",
+      "ts": "2026-12-30 13:14:22.893507+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "mail"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "6df0aed7-4ecd-413e-be31-1fd89126b98d",
+      "ts": "2026-12-30 13:14:22.901233+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "order"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "d688cc74-fad3-4e18-87d2-a778079c9258",
+      "ts": "2026-12-30 13:14:22.906237+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "noise"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "21388845-75b8-4d85-89fa-a1db91a0d9b7",
+      "ts": "2026-12-30 13:14:22.911961+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "mail"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "2ef786f3-a6b8-47d1-be45-3160c49ab850",
+      "ts": "2026-12-30 13:14:22.916895+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "order"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "86546af7-a08a-425e-b4eb-f6b91c1d5c55",
+      "ts": "2026-12-30 13:14:22.921117+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "hearing_summary",
+      "inputs": {},
+      "outputs": {
+        "count": 2
+      }
+    },
+    {
+      "id": "b3c93b6f-f0fd-44db-969a-2b483ae34532",
+      "ts": "2026-12-30 13:14:22.934144+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "mail"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "e4daecd2-7435-4261-a926-94095eed88a7",
+      "ts": "2026-12-30 13:14:22.939159+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "order"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "8018fa3a-f183-4b8d-af51-569e456fa5d3",
+      "ts": "2026-12-30 13:14:22.946774+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "noise"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "6cdab9b3-f551-431c-881c-7424b2c8cd15",
+      "ts": "2026-12-30 13:14:22.951903+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "mail"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "5cb7cfb7-22cf-40a4-80ba-0c5db3ac8ee4",
+      "ts": "2026-12-30 13:14:22.957255+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "order"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "3cd2c9b0-e298-4db3-b9d6-c69d7537d0cd",
+      "ts": "2026-12-30 13:14:22.962660+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "noise"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "ca93ebae-911f-4ade-be9b-df2f4244c276",
+      "ts": "2026-12-30 13:14:22.969919+00:00",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Report the confirmed hearing date and preserve the deposit fact."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "46495f0e-9450-4005-a10a-5b77a203a4ce",
+      "ts": "2026-12-30 13:30:29.517806+00:00",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 9,
+    "tool_calls": 8,
+    "input_tokens": 116,
+    "output_tokens": 3,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 966.7715764000313,
+    "cost": null
+  }
+}

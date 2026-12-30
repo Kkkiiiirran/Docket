@@ -1,0 +1,208 @@
+{
+  "outcome": "success",
+  "facts": {
+    "responsible": "Meera"
+  },
+  "state": {
+    "tasks": {
+      "t1": {
+        "owner": "Meera",
+        "due": "2027-08-05",
+        "status": "open"
+      }
+    },
+    "calendar": {},
+    "outbox": [],
+    "memory": {}
+  },
+  "evidence_ids": [
+    "meeting"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "e0b38826-97c2-4a9c-80a1-be18d4b63ed2",
+      "ts": "2026-12-29T21:03:26.901255Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "From the meeting, create the approved task once and report its owner and due date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "510b12f8-72a0-48f2-8b23-0b604506e994",
+      "ts": "2026-12-29T21:03:26.903775Z",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": []
+      }
+    },
+    {
+      "id": "8c5c6fee-8654-4811-b470-9c8e3068d5cf",
+      "ts": "2026-12-29T21:03:26.907336Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "From the meeting, create the approved task once and report its owner and due date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "86fe789a-6619-4a88-9d7f-e4e678cfbf25",
+      "ts": "2026-12-29T21:03:26.909657Z",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "approved_task"
+        ]
+      }
+    },
+    {
+      "id": "a55ecdc5-57b2-4987-a94a-9f1444c4c2fe",
+      "ts": "2026-12-29T21:03:26.917101Z",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "approved_task",
+      "inputs": {
+        "capability": "task",
+        "tool": "apply_action"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "0ff9755b-635a-4fa2-85c0-484c97951685",
+      "ts": "2026-12-29T21:03:26.919594Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "feee0923-a248-4cf0-a37b-ac6d4356c26d",
+      "ts": "2026-12-29T21:03:26.922887Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "57efb03e-cd7b-4bc8-b21b-56da409a0eff",
+      "ts": "2026-12-29T21:03:26.924888Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "write",
+        "target": "a3"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "write allowed"
+      }
+    },
+    {
+      "id": "c44451d5-4e36-4fb9-9265-104c99c2d287",
+      "ts": "2026-12-29T21:03:26.944174Z",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "approved_task",
+      "inputs": {},
+      "outputs": {
+        "action_id": "t1",
+        "status": "written"
+      }
+    },
+    {
+      "id": "ae7590c9-257a-4f0c-b4d5-37cffa978aaa",
+      "ts": "2026-12-29T21:03:26.950673Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "487f64d6-572c-4b90-8c72-146656d8c49b",
+      "ts": "2026-12-29T21:03:26.952686Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "40f4c6da-39db-452c-8831-5e6f592f0602",
+      "ts": "2026-12-29T21:03:26.955688Z",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "From the meeting, create the approved task once and report its owner and due date."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "2f7fda6a-9db3-4d4b-bb15-81046444d155",
+      "ts": "2026-12-29T21:03:36.393658Z",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 6,
+    "input_tokens": 68,
+    "output_tokens": 84,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 9.537463000015123,
+    "cost": null
+  }
+}

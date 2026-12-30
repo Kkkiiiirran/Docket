@@ -1,0 +1,184 @@
+{
+  "outcome": "success",
+  "facts": {},
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {}
+  },
+  "evidence_ids": [
+    "meeting"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "2f3af1d5-d19e-4c0c-97de-f3592f470ebb",
+      "ts": "2026-12-29T20:59:56.007952Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "From the meeting, create the approved task once and report its owner and due date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "2c072ef9-3deb-4791-81b8-2a331c0a6dd1",
+      "ts": "2026-12-29T20:59:56.011083Z",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": []
+      }
+    },
+    {
+      "id": "6b80ce0c-aed1-47f1-8a6f-05475a7410ff",
+      "ts": "2026-12-29T20:59:56.017187Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "From the meeting, create the approved task once and report its owner and due date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "877ecf1c-e158-48e2-b3e4-80365749a08b",
+      "ts": "2026-12-29T20:59:56.020275Z",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "SingleToolPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "e08f3e17-8814-4a01-ad55-83a2d33cbfe3",
+      "ts": "2026-12-29T20:59:56.028776Z",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "work",
+      "inputs": {
+        "capability": "work",
+        "tool": "search_documents"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "df3467bc-ab0c-421b-918a-3c2beeb29524",
+      "ts": "2026-12-29T20:59:56.031143Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "84fe2c26-9645-42ac-a7da-7539bdb11e75",
+      "ts": "2026-12-29T20:59:56.033480Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "240a6b66-7714-4976-9ea9-dc4eba9b9462",
+      "ts": "2026-12-29T20:59:56.035514Z",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "work",
+      "inputs": {},
+      "outputs": {
+        "count": 1
+      }
+    },
+    {
+      "id": "812f3f6a-026c-40c0-907a-d2f0f357aa23",
+      "ts": "2026-12-29T20:59:56.039963Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "e596c072-e832-433e-ae41-b9cb1b72692b",
+      "ts": "2026-12-29T20:59:56.042816Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "meeting"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "c7f2d27f-2393-4563-937c-038610857d77",
+      "ts": "2026-12-29T20:59:56.044986Z",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "From the meeting, create the approved task once and report its owner and due date."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "340be144-fa7e-4279-9f16-fb298d83ae77",
+      "ts": "2026-12-29T21:00:05.500776Z",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 4,
+    "input_tokens": 61,
+    "output_tokens": 60,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 9.526839500002097,
+    "cost": null
+  }
+}

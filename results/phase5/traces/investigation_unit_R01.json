@@ -1,0 +1,2353 @@
+{
+  "question_id": "R01",
+  "strategy": "UnitAssistedVerified",
+  "actor_id": "kavya",
+  "outcome": "success",
+  "findings": [
+    {
+      "sentence": "purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a",
+      "label": "sc-efbf193a24e75f12",
+      "quote": "purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a",
+      "span": [
+        9764,
+        9991
+      ]
+    },
+    {
+      "sentence": ": \"Thus there is accord and satisfaction by final settlement of the claims. The subsequent allegation of coercion is an afterthought and a devise to get over the settlement of the dispute, acceptance of the payment and receipt voluntarily given.\"",
+      "label": "sc-d49d61fc4803b680",
+      "quote": ": \"Thus there is accord and satisfaction by final settlement of the claims. The subsequent allegation of coercion is an afterthought and a devise to get over the settlement of the dispute, acceptance of the payment and receipt voluntarily given.\"",
+      "span": [
+        19848,
+        20094
+      ]
+    },
+    {
+      "sentence": "released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating",
+      "label": "sc-ab2a746e4d3deaf9",
+      "quote": "released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating",
+      "span": [
+        57418,
+        57671
+      ]
+    },
+    {
+      "sentence": "and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under Section 20 of the Arbitration Act, 1940, it is necessary that there should be an arbitration agreement",
+      "label": "sc-d49d61fc4803b680",
+      "quote": "and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under Section 20 of the Arbitration Act, 1940, it is necessary that there should be an arbitration agreement",
+      "span": [
+        18069,
+        18301
+      ]
+    },
+    {
+      "sentence": "ciples of right and good conscience.\" The fact situation in the present case, would lead to the conclusion that the arbitration agreement subsists because: (i) Disputes as regard final bill arose prior to its acceptance thereof in view the fact",
+      "label": "sc-d49d61fc4803b680",
+      "quote": "ciples of right and good conscience.\" The fact situation in the present case, would lead to the conclusion that the arbitration agreement subsists because: (i) Disputes as regard final bill arose prior to its acceptance thereof in view the fact",
+      "span": [
+        31531,
+        31775
+      ]
+    },
+    {
+      "sentence": "37. The upshot of the judgment in Vidya Drolia is affirmation of the position of law expounded in Duro Felguera and Mayavati Trading, which continue to hold the field. It must be understood clearly that Vidya Drolia has not resurrected",
+      "label": "sc-abaf0e20b5b849c1",
+      "quote": "37. The upshot of the judgment in Vidya Drolia is affirmation of the position of law expounded in Duro Felguera and Mayavati Trading, which continue to hold the field. It must be understood clearly that Vidya Drolia has not resurrected",
+      "span": [
+        51207,
+        51442
+      ]
+    },
+    {
+      "sentence": "P. Sathasivam, J. 1) This appeal is directed against the judgment and final order dated 07.10.2002 passed by the Division Bench of the High Court of Gujarat whereby the High Court set aside the judgment and decree dated 14.12.1982 passed",
+      "label": "sc-efbf193a24e75f12",
+      "quote": "P. Sathasivam, J. 1) This appeal is directed against the judgment and final order dated 07.10.2002 passed by the Division Bench of the High Court of Gujarat whereby the High Court set aside the judgment and decree dated 14.12.1982 passed",
+      "span": [
+        185,
+        422
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "sc-ab2a746e4d3deaf9",
+    "sc-abaf0e20b5b849c1",
+    "sc-d49d61fc4803b680",
+    "sc-efbf193a24e75f12"
+  ],
+  "rejected_claims": [
+    {
+      "label": "matter-a-petition",
+      "quote": "ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12"
+    },
+    {
+      "label": "matter-a-response",
+      "quote": "HORIZON ASSEMBLIES - RESPONSE V2 SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was"
+    },
+    {
+      "label": "matter-a-meeting",
+      "quote": "Synthetic client preparation meeting SYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events. Meeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative). [M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000"
+    }
+  ],
+  "challenge": {
+    "document_id": "sc-012e230ed552c956",
+    "checked": true,
+    "quote": "9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.",
+    "trusted": false
+  },
+  "reopened": false,
+  "model": "qwen/qwen3.8-27b",
+  "model_calls": 3,
+  "units": [
+    {
+      "status": "ok",
+      "unit_id": "conclusions",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "source_text_sha256": "ab2a746e4d3deaf9c903bd00c73bf9ca48c22192c3d7ac994e98ec64dda22ecb",
+      "data": {
+        "text": "Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to the appellant to lead evidence before the arbitrator to establish a valid and binding discharge of the contract by way of accord and satisfaction, and nothing stated by the High Court or the Supreme Court shall be construed as an expression of any final opinion on that issue or on the merits of any claim or contentions of the parties.",
+        "outcome": "dismissed",
+        "finality": "final",
+        "evidence_ids": [
+          5,
+          66,
+          67,
+          405,
+          406,
+          407,
+          408
+        ],
+        "evidence_text": [
+          "R.V.RAVEENDRAN, J. Leave granted.",
+          "He therefore appointed Sri Justice S.N.Variava as the sole arbitrator.",
+          "The learned Chief Justice left open the question whether there was any coercion/undue influence in regard to issue of full and final settlement discharge voucher by the respondent, and permitted the parties to lead evidence before the arbitrator on that question.",
+          "But it is still open to the appellant to lead evidence before the arbitrator, to establish that there is a valid and binding discharge of the contract by way of accord and satisfaction.",
+          "32. We therefore find no reason to interfere with the order of the High court.",
+          "The appeal is accordingly dismissed.",
+          "We make it clear nothing stated by the High Court or by us shall be construed as expression of any final opinion on the issue whether there was accord and satisfaction nor as expression of any views on merits of any claim or contentions of the parties."
+        ]
+      }
+    },
+    {
+      "status": "ok",
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "source_text_sha256": "ab2a746e4d3deaf9c903bd00c73bf9ca48c22192c3d7ac994e98ec64dda22ecb",
+      "data": [
+        {
+          "text": "1994 Supp (3) SCC 83",
+          "evidence_ids": [
+            77
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "State of Maharashtra v. Nav Bharat Builders",
+          "spans": [
+            {
+              "sentence_id": 77,
+              "sentence_ids": [
+                77
+              ],
+              "start": 11285,
+              "end": 11305
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              77
+            ]
+          },
+          "evidence_text": [
+            "In support of its contentions, reliance was placed on three decisions of this Court in State of Maharashtra v. Nav Bharat Builders [1994 Supp (3) SCC 83], M/s. [P. K. Ramaiah & Co."
+          ]
+        },
+        {
+          "text": "1994 Supp (3) SCC 126",
+          "evidence_ids": [
+            77,
+            78
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "M/s. [P. K. Ramaiah & Co. v. Chairman & Managing Director, National Thermal Power Corpn.]",
+          "spans": [
+            {
+              "sentence_id": 78,
+              "sentence_ids": [
+                78
+              ],
+              "start": 11399,
+              "end": 11420
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              77,
+              78
+            ]
+          },
+          "evidence_text": [
+            "In support of its contentions, reliance was placed on three decisions of this Court in State of Maharashtra v. Nav Bharat Builders [1994 Supp (3) SCC 83], M/s. [P. K. Ramaiah & Co.",
+            "v. Chairman & Managing Director, National Thermal Power Corpn.] [1994 Supp (3) SCC 126] and Nathani Steels Ltd. v. Associated Constructions [1995 Supp (3) SCC 324]."
+          ]
+        },
+        {
+          "text": "1995 Supp (3) SCC 324",
+          "evidence_ids": [
+            78
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Nathani Steels Ltd. v. Associated Constructions",
+          "spans": [
+            {
+              "sentence_id": 78,
+              "sentence_ids": [
+                78
+              ],
+              "start": 11475,
+              "end": 11496
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              78
+            ]
+          },
+          "evidence_text": [
+            "v. Chairman & Managing Director, National Thermal Power Corpn.] [1994 Supp (3) SCC 126] and Nathani Steels Ltd. v. Associated Constructions [1995 Supp (3) SCC 324]."
+          ]
+        },
+        {
+          "text": "1974 (1) SCC 141",
+          "evidence_ids": [
+            85
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Damodar Valley Corporation v. K. K.Kar",
+          "spans": [
+            {
+              "sentence_id": 85,
+              "sentence_ids": [
+                85
+              ],
+              "start": 13439,
+              "end": 13455
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              85
+            ]
+          },
+          "evidence_text": [
+            "In support of the said contentions, reliance was placed on the decisions of this Court in Damodar Valley Corporation v. K. K.Kar [1974 (1) SCC 141], M/s. Bharat Heavy Electricals Ltd., Ranipur v. M/s. Amar Nath Bhan Prakash [1982 (1) SCC 625], Union of India vs. L. K. Ahuja & Co."
+          ]
+        },
+        {
+          "text": "1982 (1) SCC 625",
+          "evidence_ids": [
+            85
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "M/s. Bharat Heavy Electricals Ltd., Ranipur v. M/s. Amar Nath Bhan Prakash",
+          "spans": [
+            {
+              "sentence_id": 85,
+              "sentence_ids": [
+                85
+              ],
+              "start": 13534,
+              "end": 13550
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              85
+            ]
+          },
+          "evidence_text": [
+            "In support of the said contentions, reliance was placed on the decisions of this Court in Damodar Valley Corporation v. K. K.Kar [1974 (1) SCC 141], M/s. Bharat Heavy Electricals Ltd., Ranipur v. M/s. Amar Nath Bhan Prakash [1982 (1) SCC 625], Union of India vs. L. K. Ahuja & Co."
+          ]
+        },
+        {
+          "text": "1988 (3) SCC 76",
+          "evidence_ids": [
+            85,
+            86,
+            260,
+            261
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Union of India vs. L. K. Ahuja & Co.",
+          "spans": [
+            {
+              "sentence_id": 86,
+              "sentence_ids": [
+                86
+              ],
+              "start": 13591,
+              "end": 13606
+            },
+            {
+              "sentence_id": 261,
+              "sentence_ids": [
+                261
+              ],
+              "start": 44693,
+              "end": 44708
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              85
+            ]
+          },
+          "evidence_text": [
+            "In support of the said contentions, reliance was placed on the decisions of this Court in Damodar Valley Corporation v. K. K.Kar [1974 (1) SCC 141], M/s. Bharat Heavy Electricals Ltd., Ranipur v. M/s. Amar Nath Bhan Prakash [1982 (1) SCC 625], Union of India vs. L. K. Ahuja & Co.",
+            "[1988 (3) SCC 76], Jayesh Engineering Works v. New India Assurance Co.",
+            "23.3) In Union of India vs. L.K. Ahuja & Co.",
+            "- 1988 (3) SCC 76, this Court observed: \"In order to be entitled to ask for a reference under section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same."
+          ]
+        },
+        {
+          "text": "2000 ([10) SCC 178",
+          "evidence_ids": [
+            86,
+            87
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Jayesh Engineering Works v. New India Assurance Co. Ltd.",
+          "spans": [
+            {
+              "sentence_id": 87,
+              "sentence_ids": [
+                87
+              ],
+              "start": 13667,
+              "end": 13685
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              86,
+              87
+            ]
+          },
+          "evidence_text": [
+            "[1988 (3) SCC 76], Jayesh Engineering Works v. New India Assurance Co.",
+            "Ltd. [2000 ([10) SCC 178], Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors] [2004 ([2) SCC 663], and Ambica Construction v. Union of India] [2006 (13) SCC 475]."
+          ]
+        },
+        {
+          "text": "2004 ([2) SCC 663",
+          "evidence_ids": [
+            87
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors",
+          "spans": [
+            {
+              "sentence_id": 87,
+              "sentence_ids": [
+                87
+              ],
+              "start": 13778,
+              "end": 13795
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              87
+            ]
+          },
+          "evidence_text": [
+            "Ltd. [2000 ([10) SCC 178], Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors] [2004 ([2) SCC 663], and Ambica Construction v. Union of India] [2006 (13) SCC 475]."
+          ]
+        },
+        {
+          "text": "2006 (13) SCC 475",
+          "evidence_ids": [
+            87
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Ambica Construction v. Union of India",
+          "spans": [
+            {
+              "sentence_id": 87,
+              "sentence_ids": [
+                87
+              ],
+              "start": 13842,
+              "end": 13859
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              87
+            ]
+          },
+          "evidence_text": [
+            "Ltd. [2000 ([10) SCC 178], Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors] [2004 ([2) SCC 663], and Ambica Construction v. Union of India] [2006 (13) SCC 475]."
+          ]
+        },
+        {
+          "text": "1960 (1) SCR 493",
+          "evidence_ids": [
+            95,
+            96
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Union of India v. Kishorilal Gupta & Bros.",
+          "spans": [
+            {
+              "sentence_id": 96,
+              "sentence_ids": [
+                96
+              ],
+              "start": 15492,
+              "end": 15508
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              95
+            ]
+          },
+          "evidence_text": [
+            "13. In Union of India v. Kishorilal Gupta & Bros.",
+            "[1960 (1) SCR 493], this Court considered the question whether the arbitration clause in the contract will cease to have effect, when the contract stood discharged as a result of settlement."
+          ]
+        },
+        {
+          "text": "AIR 1968 SC 522",
+          "evidence_ids": [
+            110
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Naithani Jute Mills Ltd. vs. Khyaliram Jagannath",
+          "spans": [
+            {
+              "sentence_id": 110,
+              "sentence_ids": [
+                110
+              ],
+              "start": 17923,
+              "end": 17938
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              110
+            ]
+          },
+          "evidence_text": [
+            "14. The decision in Kishorilal Gupta was followed and reiterated in several decisions including [Naithani Jute Mills Ltd. vs. Khyaliram Jagannath] ([AIR 1968 SC 522), Damodar Valley Corporation vs. K. K. Kar] [1974 ([1) SCC 141] and Indian Drugs & Pharmaceuticals Ltd. vs. Indo Swiss Synthetic Gem Manufacturing Co."
+          ]
+        },
+        {
+          "text": "1974 ([1) SCC 141",
+          "evidence_ids": [
+            110
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Damodar Valley Corporation vs. K. K. Kar",
+          "spans": [
+            {
+              "sentence_id": 110,
+              "sentence_ids": [
+                110
+              ],
+              "start": 17984,
+              "end": 18001
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              110
+            ]
+          },
+          "evidence_text": [
+            "14. The decision in Kishorilal Gupta was followed and reiterated in several decisions including [Naithani Jute Mills Ltd. vs. Khyaliram Jagannath] ([AIR 1968 SC 522), Damodar Valley Corporation vs. K. K. Kar] [1974 ([1) SCC 141] and Indian Drugs & Pharmaceuticals Ltd. vs. Indo Swiss Synthetic Gem Manufacturing Co."
+          ]
+        },
+        {
+          "text": "1996 (1) SCC 54",
+          "evidence_ids": [
+            110,
+            111
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Indian Drugs & Pharmaceuticals Ltd. vs. Indo Swiss Synthetic Gem Manufacturing Co. Ltd.",
+          "spans": [
+            {
+              "sentence_id": 111,
+              "sentence_ids": [
+                111
+              ],
+              "start": 18097,
+              "end": 18112
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              110,
+              111
+            ]
+          },
+          "evidence_text": [
+            "14. The decision in Kishorilal Gupta was followed and reiterated in several decisions including [Naithani Jute Mills Ltd. vs. Khyaliram Jagannath] ([AIR 1968 SC 522), Damodar Valley Corporation vs. K. K. Kar] [1974 ([1) SCC 141] and Indian Drugs & Pharmaceuticals Ltd. vs. Indo Swiss Synthetic Gem Manufacturing Co.",
+            "Ltd.] (1996 (1) SCC 54)."
+          ]
+        },
+        {
+          "text": "2005 (8) SCC 618",
+          "evidence_ids": [
+            126,
+            127
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "SBP & Co. vs. Patel Engineering Ltd.",
+          "spans": [
+            {
+              "sentence_id": 127,
+              "sentence_ids": [
+                127
+              ],
+              "start": 20526,
+              "end": 20542
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              126,
+              127
+            ]
+          },
+          "evidence_text": [
+            "In SBP & Co.",
+            "vs. Patel Engineering Ltd. - 2005 (8) SCC 618, a seven Judge Bench of this Court considered the scope of section 11 of the Act and held that the scheme of section 11 of the Act required the Chief Justice or his designate to decide whether there is an arbitration"
+          ]
+        },
+        {
+          "text": "41 IA 142",
+          "evidence_ids": [
+            192
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Payana Reena Saminathan vs. Pana Lana Palaniappa",
+          "spans": [
+            {
+              "sentence_id": 192,
+              "sentence_ids": [
+                192
+              ],
+              "start": 33059,
+              "end": 33068
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              192
+            ]
+          },
+          "evidence_text": [
+            "The classic definition of the term accord and satisfaction' given by the Privy Council in Payana Reena Saminathan vs. Pana Lana Palaniappa - 41 IA 142 (reiterated in Kishorilal Gupta) is as under: \"The receipt' given by the appellants and accepted by the respondent, and acted on by both parties proves conclusively that all the parties agreed to a settlement of all their existing disputes by the arrangement formulated in the receipt'."
+          ]
+        },
+        {
+          "text": "1999 (6) SCC 400",
+          "evidence_ids": [
+            311,
+            312
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "United India Insurance Co. Ltd., vs. Ajmer Singh Cotton & General Mills",
+          "spans": [
+            {
+              "sentence_id": 312,
+              "sentence_ids": [
+                312
+              ],
+              "start": 53172,
+              "end": 53188
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              311,
+              312
+            ]
+          },
+          "evidence_text": [
+            "In [United India Insurance Co.",
+            "Ltd., vs. Ajmer Singh Cotton & General Mills] - 1999 (6) SCC 400, this Court held:"
+          ]
+        },
+        {
+          "text": "2006 (8) SCC 156",
+          "evidence_ids": [
+            318,
+            319
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "National Insurance Co. Ltd. vs. Nipha Exports (P) Ltd.",
+          "spans": [
+            {
+              "sentence_id": 319,
+              "sentence_ids": [
+                319
+              ],
+              "start": 54501,
+              "end": 54517
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              318,
+              319
+            ]
+          },
+          "evidence_text": [
+            "The above principle was followed and reiterated in National Insurance Co.",
+            "Ltd. vs. Nipha Exports (P) Ltd. - 2006 (8) SCC 156 and National Insurance Co."
+          ]
+        },
+        {
+          "text": "2008 (5) SCC 400",
+          "evidence_ids": [
+            319,
+            320,
+            321
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "National Insurance Co. Ltd., vs. Sehtia Shoes",
+          "spans": [
+            {
+              "sentence_id": 320,
+              "sentence_ids": [
+                320,
+                321
+              ],
+              "start": 54570,
+              "end": 54587
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              319,
+              320
+            ]
+          },
+          "evidence_text": [
+            "Ltd. vs. Nipha Exports (P) Ltd. - 2006 (8) SCC 156 and National Insurance Co.",
+            "Ltd., vs. Sehtia Shoes - 2008 (5) SCC",
+            "400. It will also not be out of place to refer to what this Court had said in [Central Inland Water Transport Corporation Ltd. vs. Brojo Nath Ganguly] - 1986 (3) SCC 156 in a different context (not intended to apply to commercial transactions): \"(This) principle is that the courts will not enforce and will, when called upon to do so, strike down an unfair and unreasonable contract, or an unfair and unreasonable clause in a contract, entered into between parties who are not equal in bargaining power."
+          ]
+        },
+        {
+          "text": "1986 (3) SCC 156",
+          "evidence_ids": [
+            321
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Central Inland Water Transport Corporation Ltd. vs. Brojo Nath Ganguly",
+          "spans": [
+            {
+              "sentence_id": 321,
+              "sentence_ids": [
+                321
+              ],
+              "start": 54737,
+              "end": 54753
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              321
+            ]
+          },
+          "evidence_text": [
+            "400. It will also not be out of place to refer to what this Court had said in [Central Inland Water Transport Corporation Ltd. vs. Brojo Nath Ganguly] - 1986 (3) SCC 156 in a different context (not intended to apply to commercial transactions): \"(This) principle is that the courts will not enforce and will, when called upon to do so, strike down an unfair and unreasonable contract, or an unfair and unreasonable clause in a contract, entered into between parties who are not equal in bargaining power."
+          ]
+        }
+      ]
+    },
+    {
+      "status": "ok",
+      "unit_id": "conclusions",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "clean_v1",
+      "source_text_sha256": "abaf0e20b5b849c170c9491c2596103cfeca116112dbe3467081ea49ef30f928",
+      "data": {
+        "text": "Leave is granted. The Civil Appeals are allowed and the impugned orders dated 13.10.2020 and 14.01.2021 passed by the Kerala High Court are set aside. Consequently, the application filed by the Respondent under Section 11 of the Arbitration and Conciliation Act, 1996 before the High Court is dismissed, as the notice invoking arbitration is ex facie time-barred and the disputes cannot be referred to arbitration.",
+        "outcome": "allowed",
+        "finality": "final",
+        "evidence_ids": [
+          2,
+          3,
+          12,
+          13,
+          14,
+          15,
+          300,
+          306,
+          307
+        ],
+        "evidence_text": [
+          "INDU MALHOTRA, J. Leave granted.",
+          "1. The present Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (\u201cthe 1996 Act\u201d); and (ii) whether the Court may refuse to make the reference under Section 11 where the claims are ex facie time-barred?",
+          "(e) Nortel filed an application under Section 11 of the 1996 Act before the Kerala High Court for appointment of an arbitrator.",
+          "The High Court vide Order dated 13.10.2020 referred the disputes to arbitration.",
+          "(f) BSNL filed a review petition before the High Court, which was dismissed vide Order dated 14.01.2021.",
+          "(g) The present Civil Appeal has been filed by BSNL to challenge the Orders dated 13.10.2020 and 14.01.2021 respectively.",
+          "Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case.",
+          "41. In view of the aforesaid, the present Civil Appeals are allowed, and the impugned orders dated 13.10.2020 and 14.01.2021 passed by the High Court are set aside.",
+          "The application filed under Section 11 by the Respondent before the High Court is consequently dismissed."
+        ]
+      }
+    },
+    {
+      "status": "ok",
+      "unit_id": "citations",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "clean_v1",
+      "source_text_sha256": "abaf0e20b5b849c170c9491c2596103cfeca116112dbe3467081ea49ef30f928",
+      "data": [
+        {
+          "text": "(2018) 9 SCC 472",
+          "evidence_ids": [
+            48,
+            49
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "State of Bihar & Ors. v. Bihar Rajya Bhumi Vikas Bank Samiti",
+          "spans": [
+            {
+              "sentence_id": 49,
+              "sentence_ids": [
+                49
+              ],
+              "start": 9769,
+              "end": 9785
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              48,
+              49
+            ]
+          },
+          "evidence_text": [
+            "\u201c43. \u2013 [Limitations 2 State of Bihar & Ors.",
+            "v. Bihar Rajya Bhumi Vikas Bank Samiti] (2018) 9 SCC 472."
+          ]
+        },
+        {
+          "text": "(2008) 7 SCC 169",
+          "evidence_ids": [
+            51,
+            62
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Consolidated Engineering v. Principal Secretary, Irrigation",
+          "spans": [
+            {
+              "sentence_id": 62,
+              "sentence_ids": [
+                62
+              ],
+              "start": 12323,
+              "end": 12339
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              51
+            ]
+          },
+          "evidence_text": [
+            "In Consolidated Engineering v. Principal Secretary, Irrigation,3 this Court held that: \u201c45. Learned counsel for the appellant contended that Section 43 of the AC Act makes applicable the provisions of the Limitation Act only to arbitrations, thereby expressing an intent to exclude the application to any proceedings relating to arbitration in a court.",
+            "In other words, an application under Section 11 can be filed only after a notice of arbitration in respect of the particular claim(s) / dispute(s) to 3 (2008) 7 SCC 169."
+          ]
+        },
+        {
+          "text": "(2008) 2 SCC 444",
+          "evidence_ids": [
+            66,
+            76
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.",
+          "spans": [
+            {
+              "sentence_id": 76,
+              "sentence_ids": [
+                76
+              ],
+              "start": 14764,
+              "end": 14780
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              66
+            ]
+          },
+          "evidence_text": [
+            "This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other party, a notice requiring the appointment of an arbitrator.",
+            "4 (2008) 2 SCC 444."
+          ]
+        },
+        {
+          "text": "[1988) 2 SCC 338",
+          "evidence_ids": [
+            73,
+            74
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Major (Retd.) [Inder Singh Rekhi v. DDA]",
+          "spans": [
+            {
+              "sentence_id": 74,
+              "sentence_ids": [
+                74
+              ],
+              "start": 14554,
+              "end": 14570
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              73,
+              74
+            ]
+          },
+          "evidence_text": [
+            "The decisions of this Court in Major (Retd.)",
+            "[Inder Singh Rekhi v. DDA] [([1988) 2 SCC 338], Panchu Gopal Bose v. Board of Trustees] for [Port of Calcutta [(1993) 4 SCC 338] and Utkal Commercial Corpn."
+          ]
+        },
+        {
+          "text": "(1993) 4 SCC 338",
+          "evidence_ids": [
+            74
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Panchu Gopal Bose v. Board of Trustees] for [Port of Calcutta",
+          "spans": [
+            {
+              "sentence_id": 74,
+              "sentence_ids": [
+                74
+              ],
+              "start": 14636,
+              "end": 14652
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              74
+            ]
+          },
+          "evidence_text": [
+            "[Inder Singh Rekhi v. DDA] [([1988) 2 SCC 338], Panchu Gopal Bose v. Board of Trustees] for [Port of Calcutta [(1993) 4 SCC 338] and Utkal Commercial Corpn."
+          ]
+        },
+        {
+          "text": "(1999) 2 SCC 571",
+          "evidence_ids": [
+            74,
+            75
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Utkal Commercial Corpn. v. Central Coal Fields Ltd.",
+          "spans": [
+            {
+              "sentence_id": 75,
+              "sentence_ids": [
+                75
+              ],
+              "start": 14712,
+              "end": 14728
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              74,
+              75
+            ]
+          },
+          "evidence_text": [
+            "[Inder Singh Rekhi v. DDA] [([1988) 2 SCC 338], Panchu Gopal Bose v. Board of Trustees] for [Port of Calcutta [(1993) 4 SCC 338] and Utkal Commercial Corpn.",
+            "v. Central Coal Fields Ltd.] [(1999) 2 SCC 571] also make this position clear.\u201d"
+          ]
+        },
+        {
+          "text": "2010 (6) Mh LJ 316",
+          "evidence_ids": [
+            78,
+            88
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 88,
+              "sentence_ids": [
+                88
+              ],
+              "start": 17743,
+              "end": 17761
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "The question of the applicability of Article 137 to applications under [Section 11] of the 1996 Act came up for consideration before the Bombay High Court in Leaf Biotech v. Municipal Corporation Nashik5 wherein it was held that the period of limitation for an application u/S. 11 would be governed by [Article 137] of the Limitation Act.",
+            "In my view, under Article 137 of the Limitation Act, 1963, application 5 2010 (6) Mh LJ 316. 6 (2019) 1 AIR Bom R 249."
+          ]
+        },
+        {
+          "text": "(2019) 1 AIR Bom R 249",
+          "evidence_ids": [
+            79,
+            88
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 88,
+              "sentence_ids": [
+                88
+              ],
+              "start": 17765,
+              "end": 17787
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "Subsequently, in Deepdharshan Builders Pvt. Ltd. v. Saroj6 the Bombay High Court framed the following issue: \u201c(ii) Whether Article 137 of the Schedule to the Limitation Act, 1963 would apply to the arbitration application filed under Section 11(6) of the Arbitration Act and if applies whether Section 5 of the Limitation Act, 1963 would be applicable to this arbitration application and if Section 5 applies to this arbitration application, whether the applicant has made out a sufficient cause for condonation of delay in filing this arbitration application?\u201d",
+            "In my view, under Article 137 of the Limitation Act, 1963, application 5 2010 (6) Mh LJ 316. 6 (2019) 1 AIR Bom R 249."
+          ]
+        },
+        {
+          "text": "2010 (115) DRJ 438 (DB)",
+          "evidence_ids": [
+            92,
+            98
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 98,
+              "sentence_ids": [
+                98
+              ],
+              "start": 20179,
+              "end": 20202
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "14. Other decisions of High Courts on the applicability of Article 137 are Prasar Bharti v. Maa Communication7 and [Golden Chariot v. Mukesh Panika8] passed by the Delhi High Court.",
+            "Pvt. Ltd. v. Chairman, Rajasthan Vidyut Utpadan Nigam Ltd.,9] a three-judge bench held that on a reading of sub-sections (1) 7 2010 (115) DRJ 438 (DB)."
+          ]
+        },
+        {
+          "text": "2018 SCC OnLine Del 10050",
+          "evidence_ids": [
+            92,
+            99
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 99,
+              "sentence_ids": [
+                99
+              ],
+              "start": 20206,
+              "end": 20231
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "14. Other decisions of High Courts on the applicability of Article 137 are Prasar Bharti v. Maa Communication7 and [Golden Chariot v. Mukesh Panika8] passed by the Delhi High Court.",
+            "8 2018 SCC OnLine Del 10050, SLP (C) No. 40627 / 2018 against this decision was dismissed on 31.01.2019."
+          ]
+        },
+        {
+          "text": "(2020) 14 SCC 643, 649",
+          "evidence_ids": [
+            97,
+            98,
+            100
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Geo Miller & Co. Pvt. Ltd. v. Chairman, Rajasthan Vidyut Utpadan Nigam Ltd.",
+          "spans": [
+            {
+              "sentence_id": 100,
+              "sentence_ids": [
+                100
+              ],
+              "start": 20311,
+              "end": 20333
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              97,
+              98
+            ]
+          },
+          "evidence_text": [
+            "16. In [Geo Miller & Co.",
+            "Pvt. Ltd. v. Chairman, Rajasthan Vidyut Utpadan Nigam Ltd.,9] a three-judge bench held that on a reading of sub-sections (1) 7 2010 (115) DRJ 438 (DB).",
+            "9 (2020) 14 SCC 643, 649."
+          ]
+        },
+        {
+          "text": "(1996) 2 SCC 216",
+          "evidence_ids": [
+            103
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "State of Orissa v. Damodar Das",
+          "spans": [
+            {
+              "sentence_id": 103,
+              "sentence_ids": [
+                103
+              ],
+              "start": 20925,
+              "end": 20941
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              103
+            ]
+          },
+          "evidence_text": [
+            "It is well-settled that by virtue of Article 137 of the [First Schedule to the Limitation Act, 1963] the limitation period for reference of a dispute to arbitration or for seeking appointment of an arbitrator before a court under the 1940 Act (see [State of Orissa v. Damodar Das State of Orissa v. Damodar Das, (1996) 2 SCC 216]) as well as the 1996 Act (see Grasim Industries Ltd. v. State of Kerala [Grasim Industries Ltd. v. State of Kerala, (2018) 14 SCC 265: (2018) 4 SCC (Civ) 612]) is three years from the date on which the cause of action or the claim which is sought to be arbitrated first arises.\u201d"
+          ]
+        },
+        {
+          "text": "(2018) 14 SCC 265",
+          "evidence_ids": [
+            103
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Grasim Industries Ltd. v. State of Kerala",
+          "spans": [
+            {
+              "sentence_id": 103,
+              "sentence_ids": [
+                103
+              ],
+              "start": 21059,
+              "end": 21076
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              103
+            ]
+          },
+          "evidence_text": [
+            "It is well-settled that by virtue of Article 137 of the [First Schedule to the Limitation Act, 1963] the limitation period for reference of a dispute to arbitration or for seeking appointment of an arbitrator before a court under the 1940 Act (see [State of Orissa v. Damodar Das State of Orissa v. Damodar Das, (1996) 2 SCC 216]) as well as the 1996 Act (see Grasim Industries Ltd. v. State of Kerala [Grasim Industries Ltd. v. State of Kerala, (2018) 14 SCC 265: (2018) 4 SCC (Civ) 612]) is three years from the date on which the cause of action or the claim which is sought to be arbitrated first arises.\u201d"
+          ]
+        },
+        {
+          "text": "(2018) 4 SCC (Civ) 612",
+          "evidence_ids": [
+            103
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Grasim Industries Ltd. v. State of Kerala",
+          "spans": [
+            {
+              "sentence_id": 103,
+              "sentence_ids": [
+                103
+              ],
+              "start": 21078,
+              "end": 21100
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              103
+            ]
+          },
+          "evidence_text": [
+            "It is well-settled that by virtue of Article 137 of the [First Schedule to the Limitation Act, 1963] the limitation period for reference of a dispute to arbitration or for seeking appointment of an arbitrator before a court under the 1940 Act (see [State of Orissa v. Damodar Das State of Orissa v. Damodar Das, (1996) 2 SCC 216]) as well as the 1996 Act (see Grasim Industries Ltd. v. State of Kerala [Grasim Industries Ltd. v. State of Kerala, (2018) 14 SCC 265: (2018) 4 SCC (Civ) 612]) is three years from the date on which the cause of action or the claim which is sought to be arbitrated first arises.\u201d"
+          ]
+        },
+        {
+          "text": "(2005) 8 SCC 618",
+          "evidence_ids": [
+            121,
+            122,
+            123,
+            175,
+            176,
+            177,
+            178
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "SBP & Co. v. Patel Engineering Ltd.",
+          "spans": [
+            {
+              "sentence_id": 123,
+              "sentence_ids": [
+                123
+              ],
+              "start": 24396,
+              "end": 24412
+            },
+            {
+              "sentence_id": 178,
+              "sentence_ids": [
+                178
+              ],
+              "start": 34534,
+              "end": 34550
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              121,
+              122
+            ]
+          },
+          "evidence_text": [
+            "20. In SBP & Co.",
+            "v. Patel Engineering Ltd.,11 a seven-Judge constitution bench of this Court considered the scope of Section 11 of the 1996 Act, and held that the scheme of the Act required the Chief Justice, or his designate, to 10 Section 11(9) of the 1996 Act.",
+            "11 (2005) 8 SCC 618.",
+            "59. The scope of the power under Section 11(6) of the 1996 Act was considerably wide in view of the decisions in SBP and Co.",
+            "[SBP and Co.",
+            "v. Patel Engg.",
+            "Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co."
+          ]
+        },
+        {
+          "text": "(2009) 1 SCC 267",
+          "evidence_ids": [
+            147,
+            148,
+            151,
+            178,
+            179,
+            180
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "National Insurance Co. Ltd. v. Boghara Polyfab Pvt. Ltd.",
+          "spans": [
+            {
+              "sentence_id": 151,
+              "sentence_ids": [
+                151
+              ],
+              "start": 30108,
+              "end": 30124
+            },
+            {
+              "sentence_id": 180,
+              "sentence_ids": [
+                180
+              ],
+              "start": 34631,
+              "end": 34647
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              147,
+              148
+            ]
+          },
+          "evidence_text": [
+            "21. Subsequently, in National Insurance Co.",
+            "Ltd. v. Boghara Polyfab Pvt. Ltd.,12 the Court classified the preliminary issues to be decided by the Chief Justice of India, / Chief Justice of a High Court, as the case may be, under Section 11, and those which must be decided by the arbitrator, into three categories: (i) issues which the Chief Justice, or his designate are bound to decide are whether the party making the application has approached the appropriate High Court; whether there is an arbitration agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are: as to whether the claim is a dead or long-barred claim, or a live claim; whether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection; (iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \u201cexcepted\u201d or excluded from arbitration); merits of the claims involved.",
+            "If the dispute prima facie appears 12 (2009) 1 SCC 267. 13 (2011) 12 SCC 349.",
+            "Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co.",
+            "Ltd. v. Boghara Polyfab (P) Ltd.,",
+            "(2009) 1 SCC 267: (2009) 1 SCC (Civ) 117]."
+          ]
+        },
+        {
+          "text": "(2011) 12 SCC 349",
+          "evidence_ids": [
+            149,
+            150,
+            151
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Union of India & Ors. v. Master Construction Co.",
+          "spans": [
+            {
+              "sentence_id": 151,
+              "sentence_ids": [
+                151
+              ],
+              "start": 30129,
+              "end": 30146
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              149,
+              150
+            ]
+          },
+          "evidence_text": [
+            "22. In Union of India & Ors.",
+            "v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made.",
+            "If the dispute prima facie appears 12 (2009) 1 SCC 267. 13 (2011) 12 SCC 349."
+          ]
+        },
+        {
+          "text": "(2017) 9 SCC 729",
+          "evidence_ids": [
+            166,
+            173,
+            187
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Duro Felguera SA v. Gangavaram Port Ltd.",
+          "spans": [
+            {
+              "sentence_id": 173,
+              "sentence_ids": [
+                173
+              ],
+              "start": 34206,
+              "end": 34222
+            },
+            {
+              "sentence_id": 187,
+              "sentence_ids": [
+                187
+              ],
+              "start": 36015,
+              "end": 36031
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              166
+            ]
+          },
+          "evidence_text": [
+            "24. Sub-section (6A) came up for consideration in the case of [Duro Felguera SA v. Gangavaram Port Ltd.14], wherein this Court held that the legislative policy was to minimize judicial intervention at the appointment stage.",
+            "The resolution to that is simple\u2014it needs to be seen if 14 (2017) 9 SCC 729.",
+            "(2019) 2 SCC (Civ) 785], as Section 11(6-A) is confined to the examination of the existence of an arbitration agreement and is to be understood in the narrow sense as has been laid down in the judgment in [Duro Felguera, SA [Duro Felguera, SA v. Gangavaram Port Ltd.], (2017) 9 SCC 729\u201d"
+          ]
+        },
+        {
+          "text": "(2009) 1 SCC (Civ) 117",
+          "evidence_ids": [
+            178,
+            179,
+            180
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "National Insurance Co. Ltd. v. Boghara Polyfab (P) Ltd.",
+          "spans": [
+            {
+              "sentence_id": 180,
+              "sentence_ids": [
+                180
+              ],
+              "start": 34649,
+              "end": 34671
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              178,
+              179
+            ]
+          },
+          "evidence_text": [
+            "Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co.",
+            "Ltd. v. Boghara Polyfab (P) Ltd.,",
+            "(2009) 1 SCC 267: (2009) 1 SCC (Civ) 117]."
+          ]
+        },
+        {
+          "text": "(2019) 8 SCC 714",
+          "evidence_ids": [
+            183,
+            194
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 194,
+              "sentence_ids": [
+                194
+              ],
+              "start": 37464,
+              "end": 37480
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "25. In Mayavati Trading Company Private Ltd. v. Pradyut Dev Burman15, a three-judge bench held that the scope of power of the Court under [Section 11 (6A)] had to be construed in the narrow sense.",
+            "15 (2019) 8 SCC 714. 16 (2020) 2 SCC 455."
+          ]
+        },
+        {
+          "text": "(2019) 5 SCC 362",
+          "evidence_ids": [
+            185,
+            186
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "United India Insurance Co. Ltd. v. Antique Art Exports (P) Ltd.",
+          "spans": [
+            {
+              "sentence_id": 186,
+              "sentence_ids": [
+                186
+              ],
+              "start": 35727,
+              "end": 35743
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              185,
+              186
+            ]
+          },
+          "evidence_text": [
+            "This being the position, it is difficult to agree with the reasoning contained in the aforesaid judgment [United India Insurance Co.",
+            "Ltd. v. Antique Art Exports (P) Ltd., (2019) 5 SCC 362:"
+          ]
+        },
+        {
+          "text": "(2019) 2 SCC (Civ) 785",
+          "evidence_ids": [
+            185,
+            186,
+            187
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "United India Insurance Co. Ltd. v. Antique Art Exports (P) Ltd.",
+          "spans": [
+            {
+              "sentence_id": 187,
+              "sentence_ids": [
+                187
+              ],
+              "start": 35746,
+              "end": 35768
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              185,
+              186
+            ]
+          },
+          "evidence_text": [
+            "This being the position, it is difficult to agree with the reasoning contained in the aforesaid judgment [United India Insurance Co.",
+            "Ltd. v. Antique Art Exports (P) Ltd., (2019) 5 SCC 362:",
+            "(2019) 2 SCC (Civ) 785], as Section 11(6-A) is confined to the examination of the existence of an arbitration agreement and is to be understood in the narrow sense as has been laid down in the judgment in [Duro Felguera, SA [Duro Felguera, SA v. Gangavaram Port Ltd.], (2017) 9 SCC 729\u201d"
+          ]
+        },
+        {
+          "text": "(2020) 2 SCC 455",
+          "evidence_ids": [
+            188,
+            194
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Uttarakhand Purv Sainik Kalyan Nigam v. Northern Coal Field Limited",
+          "spans": [
+            {
+              "sentence_id": 194,
+              "sentence_ids": [
+                194
+              ],
+              "start": 37485,
+              "end": 37501
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              188
+            ]
+          },
+          "evidence_text": [
+            "26. In [Uttarakhand Purv Sainik Kalyan Nigam v. Northern Coal Field Limited,16] this Court took note of the recommendations of the Law Commission in its 246th Report, the relevant extract of which reads as: \u201c7.6.",
+            "15 (2019) 8 SCC 714. 16 (2020) 2 SCC 455."
+          ]
+        },
+        {
+          "text": "[2019] 1 SLR 263",
+          "evidence_ids": [
+            236,
+            237,
+            239
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 239,
+              "sentence_ids": [
+                239
+              ],
+              "start": 43290,
+              "end": 43306
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "33. In Swisbourgh Diamond Mines (Pty) Ltd. & Ors.",
+            "v. Kingdom of Lesotho17, the Singapore Court of Appeal distinguished between \u201cjurisdiction\u201d and \u201cadmissibility\u201d in paragraphs 207 and 208, which read as: \u201c207. Jurisdiction is commonly defined to refer to the \u201cpower of the tribunal to hear a case\u201d, whereas admissibility refers to \u201cwhether it is appropriate for the tribunal to hear it\u201d: Waste Management, Inc.",
+            "To this, Zachary Douglas adds 17 [2019] 1 SLR 263."
+          ]
+        },
+        {
+          "text": "[2020] SGCA 53",
+          "evidence_ids": [
+            243,
+            244,
+            250
+          ],
+          "scope": "cited_case",
+          "kind": "neutral",
+          "case_name": "BBA & Ors. v. BAZ & Anr.",
+          "spans": [
+            {
+              "sentence_id": 250,
+              "sentence_ids": [
+                250
+              ],
+              "start": 45997,
+              "end": 46011
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              243,
+              244
+            ]
+          },
+          "evidence_text": [
+            "34. The judgment in Lesotho (supra) was followed by in BBA & Ors.",
+            "v. BAZ & Anr.,18 wherein the Court of Appeal held that statutory time bars go towards admissibility.",
+            "18 [2020] SGCA 53."
+          ]
+        },
+        {
+          "text": "(2021) 2 SCC 1",
+          "evidence_ids": [
+            251,
+            266
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 266,
+              "sentence_ids": [
+                266
+              ],
+              "start": 48442,
+              "end": 48456
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "36. In a recent judgment delivered by a three-judge bench in Vidya Drolia v. Durga Trading Corporation19, on the scope of power under Sections 8 and 11, it has been held that the Court must undertake a primary first review to weed out \u201cmanifestly ex facie non-existent and invalid arbitration agreements, or non-arbitrable disputes.\u201d",
+            "Paragraph 148 of the judgment reads as follows: 19 (2021) 2 SCC 1."
+          ]
+        },
+        {
+          "text": "2007 UKHL 40",
+          "evidence_ids": [
+            272,
+            273
+          ],
+          "scope": "cited_case",
+          "kind": "neutral",
+          "case_name": "Fili Shipping Co. Ltd. v. Premium Nafta Products Ltd.",
+          "spans": [
+            {
+              "sentence_id": 273,
+              "sentence_ids": [
+                273
+              ],
+              "start": 49410,
+              "end": 49422
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              272,
+              273
+            ]
+          },
+          "evidence_text": [
+            "As observed in Premium Nafta Products Ltd. [Fili Shipping Co.",
+            "Ltd. v. Premium Nafta Products Ltd., 2007 UKHL 40: 2007 Bus LR 1719 (HL)], it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held to be valid, it would require the arbitrator to resolve the issues that have arisen.\u201d"
+          ]
+        },
+        {
+          "text": "2007 Bus LR 1719 (HL)",
+          "evidence_ids": [
+            272,
+            273
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Fili Shipping Co. Ltd. v. Premium Nafta Products Ltd.",
+          "spans": [
+            {
+              "sentence_id": 273,
+              "sentence_ids": [
+                273
+              ],
+              "start": 49424,
+              "end": 49445
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              272,
+              273
+            ]
+          },
+          "evidence_text": [
+            "As observed in Premium Nafta Products Ltd. [Fili Shipping Co.",
+            "Ltd. v. Premium Nafta Products Ltd., 2007 UKHL 40: 2007 Bus LR 1719 (HL)], it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held to be valid, it would require the arbitrator to resolve the issues that have arisen.\u201d"
+          ]
+        },
+        {
+          "text": "(1989) 4 SCC 582",
+          "evidence_ids": [
+            295,
+            302
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "S.S.Rathore v. State of Madhya Pradesh",
+          "spans": [
+            {
+              "sentence_id": 302,
+              "sentence_ids": [
+                302
+              ],
+              "start": 55116,
+              "end": 55132
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              302
+            ]
+          },
+          "evidence_text": [
+            "The period of limitation for issuing notice of arbitration would not get extended by mere exchange of letters, 20 or mere settlement discussions, where a final bill is rejected by making deductions or otherwise.",
+            "The period of limitation will begin to run from the date when there is failure to appoint the arbitrator; It has been suggested that the Parliament may consider amending Section 11 of the 1996 Act to provide a period of limitation for filing an 20 S.S.Rathore v. State of Madhya Pradesh (1989) 4 SCC 582. Union of India & Ors."
+          ]
+        },
+        {
+          "text": "(2010) 1 SCC 394",
+          "evidence_ids": [
+            295,
+            302,
+            303
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Union of India & Ors. v. Har Dayal",
+          "spans": [
+            {
+              "sentence_id": 303,
+              "sentence_ids": [
+                303
+              ],
+              "start": 55169,
+              "end": 55185
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              302,
+              303
+            ]
+          },
+          "evidence_text": [
+            "The period of limitation for issuing notice of arbitration would not get extended by mere exchange of letters, 20 or mere settlement discussions, where a final bill is rejected by making deductions or otherwise.",
+            "The period of limitation will begin to run from the date when there is failure to appoint the arbitrator; It has been suggested that the Parliament may consider amending Section 11 of the 1996 Act to provide a period of limitation for filing an 20 S.S.Rathore v. State of Madhya Pradesh (1989) 4 SCC 582. Union of India & Ors.",
+            "v. Har Dayal (2010) 1 SCC 394. CLP India Private Limited v. Gujarat Urja Vikas Nigam Limited & Anr."
+          ]
+        },
+        {
+          "text": "(2020) 5 SCC 185",
+          "evidence_ids": [
+            295,
+            303,
+            304
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "CLP India Private Limited v. Gujarat Urja Vikas Nigam Limited & Anr.",
+          "spans": [
+            {
+              "sentence_id": 304,
+              "sentence_ids": [
+                304
+              ],
+              "start": 55256,
+              "end": 55272
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              303
+            ]
+          },
+          "evidence_text": [
+            "The period of limitation for issuing notice of arbitration would not get extended by mere exchange of letters, 20 or mere settlement discussions, where a final bill is rejected by making deductions or otherwise.",
+            "v. Har Dayal (2010) 1 SCC 394. CLP India Private Limited v. Gujarat Urja Vikas Nigam Limited & Anr.",
+            "(2020) 5 SCC 185. 21 Section 21 of the Arbitration and Conciliation Act, 1996."
+          ]
+        }
+      ]
+    },
+    {
+      "status": "ok",
+      "unit_id": "conclusions",
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "source_text_sha256": "d49d61fc4803b680a2e0d9f519fcc60ba51d34fe4431cd1948ff0e96e8856284",
+      "data": {
+        "text": "The Supreme Court found no infirmity in the impugned judgment of the High Court of Kerala and accordingly dismissed the appeal with no costs awarded.",
+        "outcome": "dismissed",
+        "finality": "final",
+        "evidence_ids": [
+          185,
+          186,
+          187
+        ],
+        "evidence_text": [
+          "For the reasons aforementioned, we are of the opinion that there is no infirmity in the impugned judgment.",
+          "This appeal is, therefore, dismissed.",
+          "No Costs."
+        ]
+      }
+    },
+    {
+      "status": "ok",
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "source_text_sha256": "d49d61fc4803b680a2e0d9f519fcc60ba51d34fe4431cd1948ff0e96e8856284",
+      "data": [
+        {
+          "text": "1994 Supp (3) SCC 126",
+          "evidence_ids": [
+            66
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "P.K. Ramaiah and Company Vs. Chairman & Managing Director, National Thermal Power Corpn.",
+          "spans": [
+            {
+              "sentence_id": 66,
+              "sentence_ids": [
+                66
+              ],
+              "start": 9703,
+              "end": 9724
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              66
+            ]
+          },
+          "evidence_text": [
+            "In support of the said contention, reliance has been placed on M/s. [P.K. Ramaiah and Company Vs. Chairman & Managing Director, National Thermal Power Corpn.] [1994 Supp (3) SCC 126] and Nathani Steels Ltd. Vs. Associated Constructions [1995 Supp (3) SCC 324]."
+          ]
+        },
+        {
+          "text": "1995 Supp (3) SCC 324",
+          "evidence_ids": [
+            66
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Nathani Steels Ltd. Vs. Associated Constructions",
+          "spans": [
+            {
+              "sentence_id": 66,
+              "sentence_ids": [
+                66
+              ],
+              "start": 9780,
+              "end": 9801
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              66
+            ]
+          },
+          "evidence_text": [
+            "In support of the said contention, reliance has been placed on M/s. [P.K. Ramaiah and Company Vs. Chairman & Managing Director, National Thermal Power Corpn.] [1994 Supp (3) SCC 126] and Nathani Steels Ltd. Vs. Associated Constructions [1995 Supp (3) SCC 324]."
+          ]
+        },
+        {
+          "text": "(1974) 1 SCC 141",
+          "evidence_ids": [
+            70,
+            97
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Damodar Valley Vs. K.K. Kar",
+          "spans": [
+            {
+              "sentence_id": 70,
+              "sentence_ids": [
+                70
+              ],
+              "start": 10663,
+              "end": 10679
+            },
+            {
+              "sentence_id": 97,
+              "sentence_ids": [
+                97
+              ],
+              "start": 16330,
+              "end": 16346
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              70
+            ]
+          },
+          "evidence_text": [
+            "Reliance in this connection has been placed on Damodar Valley Vs. K.K. Kar [(1974) 1 SCC 141], M/s. Bharat Heavy Electricals Limited Vs. M/s. Amar Nath Bhan Prakash [(1982) 1 SCC 625], Union of India and Another Vs. M/s. L.K. Ahuja and Co.",
+            "In Damodar Valley Corporation vs. K.K. Kar [(1974) 1 SCC 141],this Court held: \"It appears to us that the question whether there has been a full and final settlement of a claim under the contract is itself a dispute arising 'upon' or 'in relation to' or 'in connection with' the contract."
+          ]
+        },
+        {
+          "text": "(1982) 1 SCC 625",
+          "evidence_ids": [
+            70
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "M/s. Bharat Heavy Electricals Limited Vs. M/s. Amar Nath Bhan Prakash",
+          "spans": [
+            {
+              "sentence_id": 70,
+              "sentence_ids": [
+                70
+              ],
+              "start": 10753,
+              "end": 10769
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              70
+            ]
+          },
+          "evidence_text": [
+            "Reliance in this connection has been placed on Damodar Valley Vs. K.K. Kar [(1974) 1 SCC 141], M/s. Bharat Heavy Electricals Limited Vs. M/s. Amar Nath Bhan Prakash [(1982) 1 SCC 625], Union of India and Another Vs. M/s. L.K. Ahuja and Co."
+          ]
+        },
+        {
+          "text": "(1988) 3 SCC 76",
+          "evidence_ids": [
+            70,
+            71
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Union of India and Another Vs. M/s. L.K. Ahuja and Co.",
+          "spans": [
+            {
+              "sentence_id": 71,
+              "sentence_ids": [
+                71
+              ],
+              "start": 10828,
+              "end": 10843
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              70
+            ]
+          },
+          "evidence_text": [
+            "Reliance in this connection has been placed on Damodar Valley Vs. K.K. Kar [(1974) 1 SCC 141], M/s. Bharat Heavy Electricals Limited Vs. M/s. Amar Nath Bhan Prakash [(1982) 1 SCC 625], Union of India and Another Vs. M/s. L.K. Ahuja and Co.",
+            "[(1988) 3 SCC 76] and Jayesh Engineering Works Vs. New India Assurance Co."
+          ]
+        },
+        {
+          "text": "(2000) 10 SCC 178",
+          "evidence_ids": [
+            71,
+            72
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Jayesh Engineering Works Vs. New India Assurance Co. Ltd.",
+          "spans": [
+            {
+              "sentence_id": 72,
+              "sentence_ids": [
+                72
+              ],
+              "start": 10908,
+              "end": 10925
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              71,
+              72
+            ]
+          },
+          "evidence_text": [
+            "[(1988) 3 SCC 76] and Jayesh Engineering Works Vs. New India Assurance Co.",
+            "Ltd. [(2000) 10 SCC 178]."
+          ]
+        },
+        {
+          "text": "AIR 1959 SC 1362",
+          "evidence_ids": [
+            101
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Union of India Vs. Kishorilal Gupta",
+          "spans": [
+            {
+              "sentence_id": 101,
+              "sentence_ids": [
+                101
+              ],
+              "start": 17010,
+              "end": 17026
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              101
+            ]
+          },
+          "evidence_text": [
+            "See [Union of India Vs. Kishorilal Gupta (AIR 1959 SC 1362) and Majhati Jute Mills Vs. Khvalirsa (AIR 1968 SC 522)."
+          ]
+        },
+        {
+          "text": "AIR 1968 SC 522",
+          "evidence_ids": [
+            101
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Majhati Jute Mills Vs. Khvalirsa",
+          "spans": [
+            {
+              "sentence_id": 101,
+              "sentence_ids": [
+                101
+              ],
+              "start": 17066,
+              "end": 17081
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              101
+            ]
+          },
+          "evidence_text": [
+            "See [Union of India Vs. Kishorilal Gupta (AIR 1959 SC 1362) and Majhati Jute Mills Vs. Khvalirsa (AIR 1968 SC 522)."
+          ]
+        },
+        {
+          "text": "AIR 1978 Cal 228",
+          "evidence_ids": [
+            104
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Jiwnani Engineering Works Pvt. Ltd. v. Union of India",
+          "spans": [
+            {
+              "sentence_id": 104,
+              "sentence_ids": [
+                104
+              ],
+              "start": 17635,
+              "end": 17651
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              104
+            ]
+          },
+          "evidence_text": [
+            "6. It appears that these questions were discussed in the decision of the Calcutta High Court in Jiwnani Engineering Works Pvt. Ltd. v. Union of India [AIR 1978 Cal 228] where one of us (Sabyasachi Mukharji, J.) was a party and which held after discussing all these authorities that the question whether the claim sought to be raised was barred by limitation or not, was not relevant for an order under Section 20 of the Act."
+          ]
+        },
+        {
+          "text": "(1984) 3 All ER 594",
+          "evidence_ids": [
+            134
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Goodman Vs. Winchester and Alton Rly",
+          "spans": [
+            {
+              "sentence_id": 134,
+              "sentence_ids": [
+                134
+              ],
+              "start": 23096,
+              "end": 23115
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              134
+            ]
+          },
+          "evidence_text": [
+            "Circumstances leading to passing an order by the courts of law directing the parties to get their disputes determined by domestic tribunal selected by them having regard to the correspondences exchanged between the solicitors came up for consideration in Goodman Vs. Winchester and Alton Rly [(1984) 3 All ER 594] wherein it was held: \"As I have already recounted, the plaintiff's solicitor may have had in mind that if there were an arbitration clause various matters could be sorted out cheaply and quickly under it."
+          ]
+        },
+        {
+          "text": "(1984) 2 WLR 349",
+          "evidence_ids": [
+            140
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Cutts Vs. Head and Another",
+          "spans": [
+            {
+              "sentence_id": 140,
+              "sentence_ids": [
+                140
+              ],
+              "start": 24520,
+              "end": 24536
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              140
+            ]
+          },
+          "evidence_text": [
+            "What would be the effect of without prejudice offer has been considered in Cutts Vs. Head and Another [(1984) 2 WLR 349] wherein Oliver L.J. speaking for the Court of Appeals held: \"In the end, I think that the question of what meaning is given to the words \"without prejudice\" is a matter of interpretation which is capable of variation according to usage in the profession."
+          ]
+        },
+        {
+          "text": "(1988) 1 All ER 549",
+          "evidence_ids": [
+            143
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Rush & Tompkins Ltd. Vs. Greater London Council and Another",
+          "spans": [
+            {
+              "sentence_id": 143,
+              "sentence_ids": [
+                143
+              ],
+              "start": 25440,
+              "end": 25459
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              143
+            ]
+          },
+          "evidence_text": [
+            "Yet again in Rush & Tompkins Ltd. Vs. Greater London Council and Another [(1988) 1 All ER 549]: \"The rule which gives the protection of privilege to 'without prejudice' correspondence 'depends partly on public policy, namely the need to facilitate compromise, and partly on 'implied agreement' as Parker LJ stated in South Shropshire DC v Amos [1987] 1 All ER 340 at 343, [1986] 1 WLR 1271 at 1277. The nature of the implied agreement must depend on the meaning which is conventionally attached to the phrase 'without prejudice'."
+          ]
+        },
+        {
+          "text": "(1889) 23 QBD 335",
+          "evidence_ids": [
+            144,
+            145
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Walker v. Wilsher",
+          "spans": [
+            {
+              "sentence_id": 145,
+              "sentence_ids": [
+                145
+              ],
+              "start": 25998,
+              "end": 26015
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              144
+            ]
+          },
+          "evidence_text": [
+            "The classic definition of the phrase is contained in the judgment of Lindley LJ in Walker v. Wilsher",
+            "(1889) 23 QBD 335 at 337: 'What is the meaning of the words \"without prejudice\"?"
+          ]
+        },
+        {
+          "text": "[1969] 3 All ER 201",
+          "evidence_ids": [
+            148
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Tomlin v Standard Telephones and Cables Ltd.",
+          "spans": [
+            {
+              "sentence_id": 148,
+              "sentence_ids": [
+                148
+              ],
+              "start": 26614,
+              "end": 26633
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              148
+            ]
+          },
+          "evidence_text": [
+            "Although this definition was not necessary for the facts of that particular case and was therefore strictly obiter, it was expressly approved by this court in Tomlin v Standard Telephones and Cables Ltd. [1969] 3 All ER 201 at 204, 205, [1969] 1 WLR 1378 at 1383, 1385 per Danckwerts LJ and Ormrod J. (Although he dissented in the result, on this point Ormrod J agreed with the majority.)"
+          ]
+        },
+        {
+          "text": "[1984] 1 All ER 597",
+          "evidence_ids": [
+            149
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Cutts v. Head",
+          "spans": [
+            {
+              "sentence_id": 149,
+              "sentence_ids": [
+                149
+              ],
+              "start": 26904,
+              "end": 26923
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              149
+            ]
+          },
+          "evidence_text": [
+            "The definition was further cited with approval by both Oliver and Fox LJJ in this court in Cutts v. Head [1984] 1 All ER 597 at 603, 610, [1984] Ch. 290 at 303, 313. In our judgment, it may be taken as an accurate statement of the meaning of 'without prejudice', if that phrase be used without more."
+          ]
+        },
+        {
+          "text": "(1978) 3 SCC 113",
+          "evidence_ids": [
+            153
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": null,
+          "spans": [
+            {
+              "sentence_id": 153,
+              "sentence_ids": [
+                153
+              ],
+              "start": 27884,
+              "end": 27900
+            }
+          ],
+          "case_name_evidence": null,
+          "evidence_text": [
+            "[I) Central Excise, I.D.D. Jabalpur and Others Vs. Pratap Rai] [(1978) 3 SCC 113] wherein it has been held: \"The Appellate Collector has clearly used the words \"without prejudice\" which also indicate that the order of the Collector was not final and irrevocable."
+          ]
+        },
+        {
+          "text": "2003 (8) SCALE 553",
+          "evidence_ids": [
+            182
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Pure Helium India Pvt. Ltd. Vs. Oil and Natural Gas Commission",
+          "spans": [
+            {
+              "sentence_id": 182,
+              "sentence_ids": [
+                182
+              ],
+              "start": 34034,
+              "end": 34052
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              182
+            ]
+          },
+          "evidence_text": [
+            "(See [Pure Helium India Pvt. Ltd. Vs. Oil and Natural Gas Commission] reported in 2003 (8) SCALE 553)."
+          ]
+        }
+      ]
+    },
+    {
+      "status": "ok",
+      "unit_id": "conclusions",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "source_text_sha256": "efbf193a24e75f12c6b352778e9b4692f8f7fb28334db0a18c091cf4f2b6327f",
+      "data": {
+        "text": "The Supreme Court allowed the civil appeal with no order as to costs. It set aside the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 and restored the judgment and decree of the trial Court in Civil Suit No. 30 of 1977 dated 14.12.1982, holding the plaintiff entitled to the sum of Rs. 2,27,758/- with proportionate costs and interest at 6 per cent per annum from the date of the suit till realization.",
+        "outcome": "allowed",
+        "finality": "final",
+        "evidence_ids": [
+          97,
+          98,
+          99,
+          100
+        ],
+        "evidence_text": [
+          "In respect of other issues relating to execution of extra work, excavation, construction of guide bunds, pitching work, providing sand filter in river, waste weir back filling, extra masonary, providing heavy gate, additional amount due to raising of prices, additional amount towards establishment charges, interest etc., the trial Court based on the materials placed accepted certain items in toto and rejected certain claims and ultimately granted a decree for a sum of Rs. 2,27,758/- with proportionate costs and interest @ 6 per cent per annum from the date of the suit till realization.",
+          "On going through the materials placed, relevant issues framed, ultimate discussion and conclusion arrived at by the trial Court, we fully agree with the same and the plaintiff is entitled to the said amount as granted by the trial Court.",
+          "12) In the result, the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 is set aside and the judgment and decree of the trial Court in Civil Suit No. 30 of 1977 dated 14.12.1982 is restored.",
+          "The civil appeal is allowed with no order as to costs."
+        ]
+      }
+    },
+    {
+      "status": "ok",
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "source_text_sha256": "efbf193a24e75f12c6b352778e9b4692f8f7fb28334db0a18c091cf4f2b6327f",
+      "data": [
+        {
+          "text": "(2004) 2 SSC 663",
+          "evidence_ids": [
+            40
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors",
+          "spans": [
+            {
+              "sentence_id": 40,
+              "sentence_ids": [
+                40
+              ],
+              "start": 9192,
+              "end": 9208
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              40
+            ]
+          },
+          "evidence_text": [
+            "In the case of [Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors], (2004) 2 SSC 663, which relates to termination of a contract, one of the questions that arose for consideration was \"Whether after the contract comes to an end by completion of the contract work and acceptance of the final bill in full and final satisfaction and after issuance a No Due Certificate' by the contractor, can"
+          ]
+        },
+        {
+          "text": "(2006) 13 SCC 475",
+          "evidence_ids": [
+            49
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "Ambica Construction vs. Union of India",
+          "spans": [
+            {
+              "sentence_id": 49,
+              "sentence_ids": [
+                49
+              ],
+              "start": 10729,
+              "end": 10746
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              49
+            ]
+          },
+          "evidence_text": [
+            "7) In Ambica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of \"No-claim Certificate\" by the contractor."
+          ]
+        },
+        {
+          "text": "(2009) 1 SCC 267",
+          "evidence_ids": [
+            61
+          ],
+          "scope": "cited_case",
+          "kind": "reporter",
+          "case_name": "National Insurance Company Limited vs. Boghara Polyfab Private Ltd.",
+          "spans": [
+            {
+              "sentence_id": 61,
+              "sentence_ids": [
+                61
+              ],
+              "start": 13440,
+              "end": 13456
+            }
+          ],
+          "case_name_evidence": {
+            "kind": "literal_source",
+            "evidence_ids": [
+              61
+            ]
+          },
+          "evidence_text": [
+            "8) In [National Insurance Company Limited vs. Boghara Polyfab Private Ltd.], (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration."
+          ]
+        }
+      ]
+    }
+  ]
+}

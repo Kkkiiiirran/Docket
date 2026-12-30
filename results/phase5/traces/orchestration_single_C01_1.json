@@ -1,0 +1,259 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-01-10",
+    "required_documents": [
+      "contract",
+      "invoice"
+    ]
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {
+      "hearing": "2027-01-10"
+    }
+  },
+  "evidence_ids": [
+    "d1",
+    "d2"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "980a1941-29bc-4929-be99-39739292f0d6",
+      "ts": "2026-12-29 21:04:07.656651+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "4e130e39-4bc2-4399-80fa-dc7a197b9bd1",
+      "ts": "2026-12-29 21:04:07.659517+00:00",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": [
+          {
+            "status": "waiting",
+            "task": "hearing_summary",
+            "type": "after_task_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "70dab42e-2093-44a6-b327-782b3c41f607",
+      "ts": "2026-12-29 21:04:07.663917+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "027cf8d0-5cf7-4f80-9306-8239a94e6d26",
+      "ts": "2026-12-29 21:04:07.667927+00:00",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "SingleToolPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "work"
+        ]
+      }
+    },
+    {
+      "id": "bc12a37b-feed-4193-a72b-19274e0d862f",
+      "ts": "2026-12-29 21:04:07.673525+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "work",
+      "inputs": {
+        "capability": "work",
+        "tool": "search_documents"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "d0b1bdc8-f8e9-40a4-9ccb-e7683f925dab",
+      "ts": "2026-12-29 21:04:07.676689+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d1"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "c361fb1b-f101-4e9d-9ebc-af1423d812eb",
+      "ts": "2026-12-29 21:04:07.679703+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d2"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "383e8130-b148-46b5-bc6e-a81562a96728",
+      "ts": "2026-12-29 21:04:07.682474+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d1"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "45790374-a0d0-46f8-9999-5230d3d4c17f",
+      "ts": "2026-12-29 21:04:07.685470+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d2"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "02503dea-43a2-49e8-bab4-8c551fd8a2b3",
+      "ts": "2026-12-29 21:04:07.687516+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "work",
+      "inputs": {},
+      "outputs": {
+        "count": 2
+      }
+    },
+    {
+      "id": "3031ab64-e223-46a2-8d28-c96b67be34b3",
+      "ts": "2026-12-29 21:04:07.692871+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d1"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "ced4f0bc-5b17-41d4-bad1-2bc4e4853714",
+      "ts": "2026-12-29 21:04:07.696078+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d2"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "3d86f402-921a-4840-acf1-419a00351162",
+      "ts": "2026-12-29 21:04:07.698591+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d1"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "e4b02222-c684-4ce6-86fb-c043099766d6",
+      "ts": "2026-12-29 21:04:07.701678+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "d2"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "996feb7c-cd32-4564-9e0f-af1c3b2aa6e3",
+      "ts": "2026-12-29 21:04:07.703676+00:00",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "40116625-ea39-4621-ba26-bb4e06203813",
+      "ts": "2026-12-29 21:04:08.941350+00:00",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 7,
+    "input_tokens": 91,
+    "output_tokens": 70,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 1.3060533000098076,
+    "cost": null
+  }
+}

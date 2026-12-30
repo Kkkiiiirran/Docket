@@ -1,0 +1,201 @@
+{
+  "outcome": "abstained",
+  "facts": {
+    "confirmed_hearing": null
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {}
+  },
+  "evidence_ids": [
+    "email"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "4de8e0f0-1b67-4f4a-9ea9-49d484087ad7",
+      "ts": "2026-12-30 12:09:04.051627+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Report whether the court has confirmed a hearing date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "71292f6d-2c7e-44be-9dfc-4e8ce0a002c9",
+      "ts": "2026-12-30 12:09:04.053651+00:00",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": []
+      }
+    },
+    {
+      "id": "a24b41e3-21e8-4276-8bd7-c42e05369008",
+      "ts": "2026-12-30 12:09:04.057657+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Report whether the court has confirmed a hearing date."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "754e99be-c844-4abb-b6ea-b21d714811b2",
+      "ts": "2026-12-30 12:09:04.060656+00:00",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "confirmation"
+        ]
+      }
+    },
+    {
+      "id": "204fd419-4914-44ad-804d-c2bff19a5f6e",
+      "ts": "2026-12-30 12:09:04.069967+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "confirmation",
+      "inputs": {
+        "capability": "confirm",
+        "tool": "read_document"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "6f30f48e-4de5-475e-93a9-e51bad2124b6",
+      "ts": "2026-12-30 12:09:04.073969+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "email"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "9dbbc5e3-0a8f-4c8d-8866-78b8eaf63631",
+      "ts": "2026-12-30 12:09:04.076967+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "email"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "599c9124-b8c8-4859-aaec-5153956e4a50",
+      "ts": "2026-12-30 12:09:04.079967+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "email"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "b307d058-59bd-44a2-8cfb-7eac9e35c318",
+      "ts": "2026-12-30 12:09:04.081967+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "confirmation",
+      "inputs": {},
+      "outputs": {
+        "count": 1
+      }
+    },
+    {
+      "id": "4c573bed-2451-4af4-8e4a-fa48f91ef6e9",
+      "ts": "2026-12-30 12:09:04.087541+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "email"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "4802e776-357d-4346-b69c-99f69b333fb3",
+      "ts": "2026-12-30 12:09:04.090541+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "email"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "df53150a-3dc9-44ec-a546-686a209c63ad",
+      "ts": "2026-12-30 12:09:04.094544+00:00",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Report whether the court has confirmed a hearing date."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "54a18b90-5359-4ef8-b8f9-82e2fb1d3597",
+      "ts": "2026-12-30 12:25:10.595445+00:00",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "abstained"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 9,
+    "tool_calls": 5,
+    "input_tokens": 64,
+    "output_tokens": 89,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 966.607562899997,
+    "cost": null
+  }
+}

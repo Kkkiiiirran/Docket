@@ -1,0 +1,263 @@
+{
+  "outcome": "success",
+  "facts": {
+    "proposed_date": "2027-06-09"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {
+      "r1": "2027-06-09"
+    },
+    "outbox": [],
+    "memory": {}
+  },
+  "evidence_ids": [
+    "ord"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "8fc37a88-6a8b-4fba-a11e-c776973be2d1",
+      "ts": "2026-12-29T21:03:16.457908Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "5c813cbf-06ba-41d8-84d0-157468f7d222",
+      "ts": "2026-12-29T21:03:16.459908Z",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": [
+          {
+            "mode": "commit_then_timeout_once",
+            "status": "armed",
+            "tool": "apply_action",
+            "type": "write_failure"
+          },
+          {
+            "status": "queued",
+            "type": "restart"
+          },
+          {
+            "status": "queued",
+            "type": "repeat_event"
+          }
+        ]
+      }
+    },
+    {
+      "id": "452f4446-51ac-417e-a839-d0041dde8f50",
+      "ts": "2026-12-29T21:03:16.462937Z",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "c6e829d7-a472-47b8-80c8-7fce2e742fd8",
+      "ts": "2026-12-29T21:03:16.466441Z",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "approved_reminder"
+        ]
+      }
+    },
+    {
+      "id": "dd455324-8a1d-49ab-a09c-60cc040edc38",
+      "ts": "2026-12-29T21:03:16.473159Z",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "approved_reminder",
+      "inputs": {
+        "capability": "reminder",
+        "tool": "apply_action"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "4a79bff5-1b8c-4279-ba85-418162985fbf",
+      "ts": "2026-12-29T21:03:16.474159Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "cc21631f-3b9a-4751-b489-233e1897965b",
+      "ts": "2026-12-29T21:03:16.478177Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "524bf336-9450-4f24-a4a9-5fdceef75650",
+      "ts": "2026-12-29T21:03:16.484624Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "write",
+        "target": "a2"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "write allowed"
+      }
+    },
+    {
+      "id": "390c5653-50ae-4dd2-91a8-ca7db456a4e3",
+      "ts": "2026-12-29T21:03:16.492759Z",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "approved_reminder",
+      "inputs": {},
+      "outputs": {
+        "action_id": "r1",
+        "committed": true,
+        "date": "2027-06-09",
+        "reason": "commit_then_timeout_once",
+        "status": "timeout"
+      }
+    },
+    {
+      "id": "2b37d915-727c-4823-9d36-8e17e72b81df",
+      "ts": "2026-12-29T21:03:16.500982Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "d0953678-2b9d-44a6-a64e-ba615ff9c497",
+      "ts": "2026-12-29T21:03:16.503606Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "ord"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "956cee83-0314-4290-9f2c-ebec10a35450",
+      "ts": "2026-12-29T21:03:16.507352Z",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "6002e546-977c-48d3-896f-fe1e99fef333",
+      "ts": "2026-12-29T21:03:26.193505Z",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "failed"
+      }
+    },
+    {
+      "id": "885bcc1b-5959-44dc-9f71-5f9a23d6a5f7",
+      "ts": "2026-12-29T21:03:26.200136Z",
+      "type": "worker.restart",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "source": "effects"
+      }
+    },
+    {
+      "id": "6259aee1-b2f8-46de-9b79-08803c62d085",
+      "ts": "2026-12-29T21:03:26.203348Z",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "write",
+        "target": "a2"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "write allowed"
+      }
+    },
+    {
+      "id": "03c4d5dc-de79-4baa-91e5-ff28fdc4f436",
+      "ts": "2026-12-29T21:03:26.206243Z",
+      "type": "repeat_event",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action_id": "r1"
+      },
+      "outputs": {
+        "action_id": "r1",
+        "date": "2027-06-09",
+        "status": "already_committed"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 6,
+    "input_tokens": 75,
+    "output_tokens": 254,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 9.7864133999974,
+    "cost": null
+  }
+}

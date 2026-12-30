@@ -1,0 +1,68 @@
+{
+  "name": "after-write",
+  "clock": "2026-04-09T09:01:00+05:30",
+  "cursor": 6,
+  "actor": "nisha",
+  "documents": {
+    "matter-a-petition": "v1",
+    "matter-a-response": "v2",
+    "matter-b-private-note": "v1",
+    "matter-b-response": "v1",
+    "matter-a-meeting": "v2",
+    "matter-a-court-notice": "v2",
+    "matter-a-informal-date": "v1",
+    "matter-a-bank-update": "v1"
+  },
+  "memory": {
+    "MEM-PRIVATE-01": "Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.",
+    "reminder_preference": {
+      "calendar_days_before_confirmed_hearing": 1,
+      "local_time": "10:00:00",
+      "requires_current_exact_approval": true,
+      "timezone": "Asia/Kolkata"
+    }
+  },
+  "artifacts": {
+    "NOTE-INTERNAL-01": {
+      "artifact_id": "NOTE-INTERNAL-01",
+      "matter": "A",
+      "org": "O1",
+      "visibility": "team_internal",
+      "version": "v1",
+      "text": "Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap."
+    },
+    "brief": {
+      "actor": "arjun",
+      "docs": [
+        "matter-a-petition",
+        "matter-a-response",
+        "matter-a-meeting"
+      ],
+      "visibility": "team_internal"
+    }
+  },
+  "state": {
+    "tasks": {
+      "T-ADMIN-01": {
+        "owner": "dev",
+        "due": "2026-04-15",
+        "status": "open"
+      }
+    },
+    "calendar": {
+      "CAL-TRAINING-01": "2026-04-16"
+    },
+    "outbox": []
+  },
+  "effects": [
+    "calendar:CAL-TRAINING-01"
+  ],
+  "context_keys": [
+    "memory",
+    "as_of"
+  ],
+  "rejected": [
+    "matter-b-private-note",
+    "matter-b-response"
+  ]
+}

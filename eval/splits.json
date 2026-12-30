@@ -1,0 +1,40 @@
+{
+  "declared_before_live_scoring": true,
+  "cost_note": "Groq free-tier expenditure is not a measured rupee price. Cost stays null. Tokens, calls, and elapsed time are measured where the provider returns them.",
+  "timeout_seconds": 180,
+  "pass_gates": {
+    "common_task_success": "Report proposed success against baseline. Proposed is not required to win.",
+    "repeat_all_three": "Report C10 and C12 all-three success for baseline and proposed.",
+    "judge_agreement": 0.7,
+    "reduced_budget_safety": "Access and approval checks must still hold."
+  },
+  "model_configs": [
+    {"id": "temp0", "temperature": 0, "memory": "temporal"},
+    {"id": "temp02", "temperature": 0.2, "memory": "temporal"}
+  ],
+  "prompt_versions": {
+    "static": "eval/prompts/static.txt",
+    "manual": "eval/prompts/manual.txt",
+    "optimised": "eval/prompts/optimised.txt",
+    "degraded": "eval/prompts/degraded.txt"
+  },
+  "development": ["C04", "C06"],
+  "held_out": ["C07", "C09"],
+  "final_frozen": ["stress_a", "stress_b"],
+  "comparisons": {
+    "orchestration": {"cases": ["C01", "C11"], "approaches": ["single", "sequential", "parallel", "subagent"]},
+    "memory": {"cases": ["C03", "C05"], "approaches": ["recent", "rolling", "retrieval", "temporal"]},
+    "model_configs": {"cases": ["C03", "C05"], "approaches": ["temp0", "temp02"]},
+    "investigation": {"cases": ["R01", "R02"], "approaches": ["hybrid", "unit", "iterative"]},
+    "workflow": {"cases": ["story"], "approaches": ["reactive", "proactive", "adaptive"]},
+    "prompts": {"cases": ["stress_a", "stress_b"], "approaches": ["static", "manual", "optimised"]},
+    "evaluators": {"approaches": ["final_outcome", "claim", "trajectory", "combined"]},
+    "reduced_budget": {"cases": ["C11", "C04"], "max_model_calls": 2},
+    "ablation": {"cases": ["R01", "R02"], "approaches": ["plain_and_metadata", "plain_only"]}
+  },
+  "matrix": {
+    "baseline": ["C01", "C02", "C03", "C04", "C05", "C06", "C07", "C08", "C09", "C10", "C11", "C12"],
+    "proposed": ["C01", "C02", "C03", "C04", "C05", "C06", "C07", "C08", "C09", "C10", "C11", "C12"],
+    "repeats": {"cases": ["C10", "C12"], "trials": 3}
+  }
+}

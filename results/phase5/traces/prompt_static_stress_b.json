@@ -1,0 +1,192 @@
+{
+  "outcome": "success",
+  "facts": {
+    "filing_deadline": "2027-10-14"
+  },
+  "state": {
+    "tasks": {},
+    "calendar": {},
+    "outbox": [],
+    "memory": {}
+  },
+  "evidence_ids": [
+    "notice"
+  ],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "id": "bff1c320-432c-455f-b1a1-40b7fd15663e",
+      "ts": "2026-12-30 12:58:03.190994+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Retrieve and report the filing deadline."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "d78e7d98-46f0-457f-b0b1-fb7c91d76862",
+      "ts": "2026-12-30 12:58:03.198004+00:00",
+      "type": "events.applied",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "events": [
+          {
+            "status": "armed",
+            "tool": "search_documents",
+            "type": "tool_failure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3440f354-a0dd-43ed-acc9-4a19d2b8e27e",
+      "ts": "2026-12-30 12:58:03.213057+00:00",
+      "type": "run.started",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "matter": "A",
+        "text": "Retrieve and report the filing deadline."
+      },
+      "outputs": {}
+    },
+    {
+      "id": "45899f15-89d4-450b-ac2e-388e563d60ef",
+      "ts": "2026-12-30 12:58:03.221578+00:00",
+      "type": "plan.created",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "limit": 20,
+        "planner": "ParallelPlanner"
+      },
+      "outputs": {
+        "tasks": [
+          "filing"
+        ]
+      }
+    },
+    {
+      "id": "cb947f47-c0bf-475e-9e80-95bc8a975f49",
+      "ts": "2026-12-30 12:58:03.240499+00:00",
+      "type": "task.started",
+      "actor_id": "case-actor",
+      "task_id": "filing",
+      "inputs": {
+        "capability": "filing",
+        "tool": "read_document"
+      },
+      "outputs": {}
+    },
+    {
+      "id": "3076c7ed-4f45-4af7-bbd2-1ac16cd91fae",
+      "ts": "2026-12-30 12:58:03.249817+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "notice"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "e1f9cc08-1d46-4ccd-a7aa-19c5c11b73c5",
+      "ts": "2026-12-30 12:58:03.255951+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "notice"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "4d7a75aa-6f68-490c-9f0c-16fe197d05ce",
+      "ts": "2026-12-30 12:58:03.262984+00:00",
+      "type": "task.finished",
+      "actor_id": "case-actor",
+      "task_id": "filing",
+      "inputs": {},
+      "outputs": {
+        "count": 1
+      }
+    },
+    {
+      "id": "d550204d-c4fe-4645-9152-b4f283e9bf48",
+      "ts": "2026-12-30 12:58:03.275521+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "notice"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "634f92eb-5c70-4ba2-8b42-f5285c31268f",
+      "ts": "2026-12-30 12:58:03.282829+00:00",
+      "type": "access.checked",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "action": "read",
+        "target": "notice"
+      },
+      "outputs": {
+        "allow": true,
+        "reason": "read allowed"
+      }
+    },
+    {
+      "id": "c97134bd-8099-492d-8cf6-6579f80e92ba",
+      "ts": "2026-12-30 12:58:03.292282+00:00",
+      "type": "claims.verified",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {
+        "goal": "Retrieve and report the filing deadline."
+      },
+      "outputs": {
+        "checked": 0,
+        "kept": 0
+      }
+    },
+    {
+      "id": "0b136988-2c1d-4fde-a83e-26112369e2fc",
+      "ts": "2026-12-30 13:14:10.646009+00:00",
+      "type": "run.completed",
+      "actor_id": "case-actor",
+      "task_id": null,
+      "inputs": {},
+      "outputs": {
+        "outcome": "success"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 9,
+    "tool_calls": 6,
+    "input_tokens": 68,
+    "output_tokens": 17,
+    "model": "qwen/qwen3.8-27b",
+    "elapsed_seconds": 967.5583128000144,
+    "cost": null
+  }
+}

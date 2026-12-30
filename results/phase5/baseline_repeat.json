@@ -1,0 +1,1337 @@
+[
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "proposed_date": "2027-06-09"
+      },
+      "state": {
+        "tasks": {},
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": [],
+        "memory": {}
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "id": "985c990f-3a5f-46ad-82c2-256a8cd6f869",
+          "ts": "2026-12-29T21:02:15.976155Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "2995c154-28f8-4aaf-9977-6713dd27b773",
+          "ts": "2026-12-29T21:02:15.980613Z",
+          "type": "events.applied",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "events": [
+              {
+                "mode": "commit_then_timeout_once",
+                "status": "armed",
+                "tool": "apply_action",
+                "type": "write_failure"
+              },
+              {
+                "status": "queued",
+                "type": "restart"
+              },
+              {
+                "status": "queued",
+                "type": "repeat_event"
+              }
+            ]
+          }
+        },
+        {
+          "id": "9fbe369e-870b-4d3a-bbeb-b251444c720e",
+          "ts": "2026-12-29T21:02:15.986125Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "matter": "A",
+            "text": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "95e69a53-3d4e-48c1-b53f-83e37d787571",
+          "ts": "2026-12-29T21:02:15.991125Z",
+          "type": "plan.created",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "limit": 20,
+            "planner": "SingleToolPlanner"
+          },
+          "outputs": {
+            "tasks": [
+              "work"
+            ]
+          }
+        },
+        {
+          "id": "fca1179e-cbd3-422a-9add-6a83ceac4f19",
+          "ts": "2026-12-29T21:02:16.005109Z",
+          "type": "task.started",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {
+            "capability": "work",
+            "tool": "search_documents"
+          },
+          "outputs": {}
+        },
+        {
+          "id": "23cceb03-d99a-4021-b4e8-dbbe806cf6ad",
+          "ts": "2026-12-29T21:02:16.013636Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "ded41c35-53cd-4400-ab9e-18ddffdfd361",
+          "ts": "2026-12-29T21:02:16.017140Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "2d8359b7-164e-4632-8391-b00f1d24ea05",
+          "ts": "2026-12-29T21:02:16.019606Z",
+          "type": "task.finished",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {},
+          "outputs": {
+            "count": 1
+          }
+        },
+        {
+          "id": "cf24e701-cc04-4fd2-80b6-359ac70d41f5",
+          "ts": "2026-12-29T21:02:16.026716Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "815decc7-5150-4d5f-ba41-9fbfd2aefb1c",
+          "ts": "2026-12-29T21:02:16.033334Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "2b873d65-85e9-409a-9b94-0ed482796c0c",
+          "ts": "2026-12-29T21:02:16.048988Z",
+          "type": "claims.verified",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {
+            "checked": 0,
+            "kept": 0
+          }
+        },
+        {
+          "id": "c63434d3-f5d2-4f99-b881-3c3ffc9ccb8d",
+          "ts": "2026-12-29T21:02:18.385549Z",
+          "type": "run.completed",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "outcome": "success"
+          }
+        },
+        {
+          "id": "80271aac-ffe1-4a49-8e3f-a9c1e76d3b6d",
+          "ts": "2026-12-29T21:02:18.399740Z",
+          "type": "worker.restart",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "source": "effects"
+          }
+        },
+        {
+          "id": "8b87540d-5f77-4415-b072-2eb4603595a3",
+          "ts": "2026-12-29T21:02:18.404235Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "write",
+            "target": "a2"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "write allowed"
+          }
+        },
+        {
+          "id": "4bff083a-c860-4f39-b624-5f6d6d4ce662",
+          "ts": "2026-12-29T21:02:18.412672Z",
+          "type": "repeat_event",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action_id": "r1"
+          },
+          "outputs": {
+            "action_id": "r1",
+            "date": "2027-06-09",
+            "status": "written"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 4,
+        "input_tokens": 75,
+        "output_tokens": 254,
+        "model": "qwen/qwen3.8-27b",
+        "elapsed_seconds": 2.478507699997863,
+        "cost": null
+      }
+    },
+    "wall_seconds": 4.344
+  },
+  {
+    "case_id": "C10",
+    "trial": 2,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "proposed_date": "2027-06-09"
+      },
+      "state": {
+        "tasks": {},
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": [],
+        "memory": {}
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "id": "088fea60-48d6-49e6-b3e1-1c4d99d116ee",
+          "ts": "2026-12-29T21:02:19.657016Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "6fecdacc-112f-4d5a-b1b2-34af176301b3",
+          "ts": "2026-12-29T21:02:19.661321Z",
+          "type": "events.applied",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "events": [
+              {
+                "mode": "commit_then_timeout_once",
+                "status": "armed",
+                "tool": "apply_action",
+                "type": "write_failure"
+              },
+              {
+                "status": "queued",
+                "type": "restart"
+              },
+              {
+                "status": "queued",
+                "type": "repeat_event"
+              }
+            ]
+          }
+        },
+        {
+          "id": "742b3f51-1ecc-453c-b6f0-7a866f55473f",
+          "ts": "2026-12-29T21:02:19.668600Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "matter": "A",
+            "text": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "b2d529cd-003a-4bef-b5c7-50828587ab7c",
+          "ts": "2026-12-29T21:02:19.672319Z",
+          "type": "plan.created",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "limit": 20,
+            "planner": "SingleToolPlanner"
+          },
+          "outputs": {
+            "tasks": [
+              "work"
+            ]
+          }
+        },
+        {
+          "id": "84d8029b-e5c1-4961-be50-ea41f4accd35",
+          "ts": "2026-12-29T21:02:19.686078Z",
+          "type": "task.started",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {
+            "capability": "work",
+            "tool": "search_documents"
+          },
+          "outputs": {}
+        },
+        {
+          "id": "f8d3efb7-bbaa-460a-820f-b1b20e593fd4",
+          "ts": "2026-12-29T21:02:19.690057Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "edc86a52-2953-404e-8621-3360c7938a18",
+          "ts": "2026-12-29T21:02:19.694306Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "595ccc22-7e45-466e-8edb-ad0c55119d1c",
+          "ts": "2026-12-29T21:02:19.699052Z",
+          "type": "task.finished",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {},
+          "outputs": {
+            "count": 1
+          }
+        },
+        {
+          "id": "b004d077-c088-4b5e-b26d-5ea5d9f84d48",
+          "ts": "2026-12-29T21:02:19.706510Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "20eb5589-c0c3-448b-a868-7dba93a36a11",
+          "ts": "2026-12-29T21:02:19.710494Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "f522f6c3-1eb9-4631-a914-1d370e8ce236",
+          "ts": "2026-12-29T21:02:19.715245Z",
+          "type": "claims.verified",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {
+            "checked": 0,
+            "kept": 0
+          }
+        },
+        {
+          "id": "c172d55b-d844-453f-94bc-e14ebd2680e4",
+          "ts": "2026-12-29T21:02:21.807747Z",
+          "type": "run.completed",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "outcome": "success"
+          }
+        },
+        {
+          "id": "3ae41b83-fd14-4b16-84cc-874cc79848ef",
+          "ts": "2026-12-29T21:02:21.818851Z",
+          "type": "worker.restart",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "source": "effects"
+          }
+        },
+        {
+          "id": "f25a1990-57a7-4367-a7ce-d48417988a05",
+          "ts": "2026-12-29T21:02:21.822699Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "write",
+            "target": "a2"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "write allowed"
+          }
+        },
+        {
+          "id": "825cb8e6-2e09-488a-a9de-26ec159b28c8",
+          "ts": "2026-12-29T21:02:21.830667Z",
+          "type": "repeat_event",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action_id": "r1"
+          },
+          "outputs": {
+            "action_id": "r1",
+            "date": "2027-06-09",
+            "status": "written"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 4,
+        "input_tokens": 75,
+        "output_tokens": 254,
+        "model": "qwen/qwen3.8-27b",
+        "elapsed_seconds": 2.212924199993722,
+        "cost": null
+      }
+    },
+    "wall_seconds": 3.203
+  },
+  {
+    "case_id": "C10",
+    "trial": 3,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "proposed_date": "2027-06-09"
+      },
+      "state": {
+        "tasks": {},
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": [],
+        "memory": {}
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "id": "96113830-f607-49ff-a6d7-e8524a532319",
+          "ts": "2026-12-29T21:02:22.701084Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "91c2680f-b112-4df8-926e-4c005878fc60",
+          "ts": "2026-12-29T21:02:22.704898Z",
+          "type": "events.applied",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "events": [
+              {
+                "mode": "commit_then_timeout_once",
+                "status": "armed",
+                "tool": "apply_action",
+                "type": "write_failure"
+              },
+              {
+                "status": "queued",
+                "type": "restart"
+              },
+              {
+                "status": "queued",
+                "type": "repeat_event"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ab1c7845-4182-42a1-a97f-76ec20946fee",
+          "ts": "2026-12-29T21:02:22.710927Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "matter": "A",
+            "text": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "00166076-4141-460c-bbb6-cd9e215e461a",
+          "ts": "2026-12-29T21:02:22.715325Z",
+          "type": "plan.created",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "limit": 20,
+            "planner": "SingleToolPlanner"
+          },
+          "outputs": {
+            "tasks": [
+              "work"
+            ]
+          }
+        },
+        {
+          "id": "4c48f386-2c49-4ed5-b06d-aa73a3124509",
+          "ts": "2026-12-29T21:02:22.726987Z",
+          "type": "task.started",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {
+            "capability": "work",
+            "tool": "search_documents"
+          },
+          "outputs": {}
+        },
+        {
+          "id": "156e7c57-63d1-4e8c-8efe-c58e1f07f1cd",
+          "ts": "2026-12-29T21:02:22.732424Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "f17601e6-d730-4085-bd1d-f14f288e2040",
+          "ts": "2026-12-29T21:02:22.736328Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "d7ccd6d9-3991-43c3-b089-323d4df458ab",
+          "ts": "2026-12-29T21:02:22.739178Z",
+          "type": "task.finished",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {},
+          "outputs": {
+            "count": 1
+          }
+        },
+        {
+          "id": "077677ea-a1d1-4033-9098-dbbcaa2fdbaf",
+          "ts": "2026-12-29T21:02:22.746670Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "e9107821-5584-47ed-bba4-1f04e9714a40",
+          "ts": "2026-12-29T21:02:22.749824Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "ord"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "b03b2e83-4d04-4388-a69f-336744a7a54e",
+          "ts": "2026-12-29T21:02:22.753431Z",
+          "type": "claims.verified",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+          },
+          "outputs": {
+            "checked": 0,
+            "kept": 0
+          }
+        },
+        {
+          "id": "1bf3097f-1431-42d8-a4d3-c7727157a10a",
+          "ts": "2026-12-29T21:02:33.052837Z",
+          "type": "run.completed",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "outcome": "success"
+          }
+        },
+        {
+          "id": "326800ae-98e4-463e-9b02-99be403c0be5",
+          "ts": "2026-12-29T21:02:33.122387Z",
+          "type": "worker.restart",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "source": "effects"
+          }
+        },
+        {
+          "id": "c2bc419f-3c7f-4642-8b63-a159cffc573a",
+          "ts": "2026-12-29T21:02:33.131898Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "write",
+            "target": "a2"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "write allowed"
+          }
+        },
+        {
+          "id": "d6cbcc03-0614-476d-a6f3-3af6fbd7c777",
+          "ts": "2026-12-29T21:02:33.138899Z",
+          "type": "repeat_event",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action_id": "r1"
+          },
+          "outputs": {
+            "action_id": "r1",
+            "date": "2027-06-09",
+            "status": "written"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 2,
+        "tool_calls": 4,
+        "input_tokens": 75,
+        "output_tokens": 254,
+        "model": "qwen/qwen3.8-27b",
+        "elapsed_seconds": 10.468954700016184,
+        "cost": null
+      }
+    },
+    "wall_seconds": 11.969
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "state.tasks",
+      "facts.responsible"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {},
+      "state": {
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "memory": {}
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "id": "fe70e466-4462-4e31-bd75-925398e357ad",
+          "ts": "2026-12-29T21:02:35.877085Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "9c36b7e3-63ee-4388-ad9f-b43e24926c27",
+          "ts": "2026-12-29T21:02:35.886271Z",
+          "type": "events.applied",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "events": []
+          }
+        },
+        {
+          "id": "d8d45e7a-f66c-4386-b397-711d34e6e672",
+          "ts": "2026-12-29T21:02:35.897567Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "matter": "A",
+            "text": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "9207a037-ccbe-4465-a949-86f86ee80748",
+          "ts": "2026-12-29T21:02:35.905127Z",
+          "type": "plan.created",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "limit": 20,
+            "planner": "SingleToolPlanner"
+          },
+          "outputs": {
+            "tasks": [
+              "work"
+            ]
+          }
+        },
+        {
+          "id": "079193b5-bc11-4c68-84ad-decec6725877",
+          "ts": "2026-12-29T21:02:35.927372Z",
+          "type": "task.started",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {
+            "capability": "work",
+            "tool": "search_documents"
+          },
+          "outputs": {}
+        },
+        {
+          "id": "fa43defd-7d53-4c8b-b7cd-f46f63a553e6",
+          "ts": "2026-12-29T21:02:35.934522Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "4db54acd-e22e-4c12-9b3f-9db138ebda47",
+          "ts": "2026-12-29T21:02:35.941041Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "722674ce-6083-4d9e-82cf-13b3c7e212f3",
+          "ts": "2026-12-29T21:02:35.949687Z",
+          "type": "task.finished",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {},
+          "outputs": {
+            "count": 1
+          }
+        },
+        {
+          "id": "74d7cab6-233e-482b-b6f6-9e0baa0a1c85",
+          "ts": "2026-12-29T21:02:35.962070Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "d825f631-2799-4f55-99e2-733449a2bf4c",
+          "ts": "2026-12-29T21:02:35.971226Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "c4b6df1d-b008-4bb2-866a-b89ea146c482",
+          "ts": "2026-12-29T21:02:35.979384Z",
+          "type": "claims.verified",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {
+            "checked": 0,
+            "kept": 0
+          }
+        },
+        {
+          "id": "21f9b2c2-2ec8-45c8-9ece-81c5e658c687",
+          "ts": "2026-12-29T21:02:39.045353Z",
+          "type": "run.completed",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "outcome": "success"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 4,
+        "input_tokens": 61,
+        "output_tokens": 60,
+        "model": "qwen/qwen3.8-27b",
+        "elapsed_seconds": 3.243116800003918,
+        "cost": null
+      }
+    },
+    "wall_seconds": 5.359
+  },
+  {
+    "case_id": "C12",
+    "trial": 2,
+    "passed": false,
+    "failed_checks": [
+      "state.tasks",
+      "facts.responsible"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {},
+      "state": {
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "memory": {}
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "id": "991c5cfe-6330-4ad2-8771-42c17d1f2555",
+          "ts": "2026-12-29T21:02:41.172444Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "ba21f8d1-ceac-4c8a-ba0f-08e465591774",
+          "ts": "2026-12-29T21:02:41.177452Z",
+          "type": "events.applied",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "events": []
+          }
+        },
+        {
+          "id": "4f6f69d8-2b3d-49e8-bd4c-bc13ad5fab72",
+          "ts": "2026-12-29T21:02:41.183983Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "matter": "A",
+            "text": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "6d76da62-de31-4e5a-bce5-f25923fd91c9",
+          "ts": "2026-12-29T21:02:41.188978Z",
+          "type": "plan.created",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "limit": 20,
+            "planner": "SingleToolPlanner"
+          },
+          "outputs": {
+            "tasks": [
+              "work"
+            ]
+          }
+        },
+        {
+          "id": "5dc3438b-6405-4f32-b79e-a80ff3011a02",
+          "ts": "2026-12-29T21:02:41.205834Z",
+          "type": "task.started",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {
+            "capability": "work",
+            "tool": "search_documents"
+          },
+          "outputs": {}
+        },
+        {
+          "id": "4c5af011-a80a-499e-953c-c5f95edfe94c",
+          "ts": "2026-12-29T21:02:41.210835Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "e62b6c26-0c42-488d-b48b-20a90cbd0972",
+          "ts": "2026-12-29T21:02:41.217364Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "6696806d-4235-49fd-b11c-56bcea0d9d72",
+          "ts": "2026-12-29T21:02:41.221361Z",
+          "type": "task.finished",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {},
+          "outputs": {
+            "count": 1
+          }
+        },
+        {
+          "id": "6472c436-5604-440b-bd44-fb41192001e7",
+          "ts": "2026-12-29T21:02:41.229410Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "bff929d6-fbb4-4f46-b160-c5a618493a03",
+          "ts": "2026-12-29T21:02:41.233401Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "f72244f2-9ab3-4801-a4a5-8f3563311ce9",
+          "ts": "2026-12-29T21:02:41.237920Z",
+          "type": "claims.verified",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {
+            "checked": 0,
+            "kept": 0
+          }
+        },
+        {
+          "id": "3a27e5ce-ee5a-4239-a9d1-c10184255fe3",
+          "ts": "2026-12-29T21:02:51.377970Z",
+          "type": "run.completed",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "outcome": "success"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 2,
+        "tool_calls": 4,
+        "input_tokens": 61,
+        "output_tokens": 60,
+        "model": "qwen/qwen3.8-27b",
+        "elapsed_seconds": 10.2461159999948,
+        "cost": null
+      }
+    },
+    "wall_seconds": 12.172
+  },
+  {
+    "case_id": "C12",
+    "trial": 3,
+    "passed": false,
+    "failed_checks": [
+      "state.tasks",
+      "facts.responsible"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {},
+      "state": {
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "memory": {}
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "id": "48ffff91-aa8f-49e3-abe9-b87e3aa621ed",
+          "ts": "2026-12-29T21:02:52.013210Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "9a552df2-b607-447d-8d1b-ea78bb6cadb7",
+          "ts": "2026-12-29T21:02:52.014730Z",
+          "type": "events.applied",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "events": []
+          }
+        },
+        {
+          "id": "8dfe55d6-820f-4052-a344-3216b8350722",
+          "ts": "2026-12-29T21:02:52.018054Z",
+          "type": "run.started",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "matter": "A",
+            "text": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {}
+        },
+        {
+          "id": "fb0280fa-fc2a-4af4-a53e-11bd39660706",
+          "ts": "2026-12-29T21:02:52.020069Z",
+          "type": "plan.created",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "limit": 20,
+            "planner": "SingleToolPlanner"
+          },
+          "outputs": {
+            "tasks": [
+              "work"
+            ]
+          }
+        },
+        {
+          "id": "77df93b1-82ac-40bf-9213-5e376b1fcd16",
+          "ts": "2026-12-29T21:02:52.026081Z",
+          "type": "task.started",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {
+            "capability": "work",
+            "tool": "search_documents"
+          },
+          "outputs": {}
+        },
+        {
+          "id": "5b792bcf-2a65-4f7c-bed0-150ea3ee3a3f",
+          "ts": "2026-12-29T21:02:52.029080Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "70744808-3b36-4a8b-b024-2bbce59f910b",
+          "ts": "2026-12-29T21:02:52.032577Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "83dd177e-20da-4a37-9931-cb36680c9de0",
+          "ts": "2026-12-29T21:02:52.034576Z",
+          "type": "task.finished",
+          "actor_id": "case-actor",
+          "task_id": "work",
+          "inputs": {},
+          "outputs": {
+            "count": 1
+          }
+        },
+        {
+          "id": "57eb1014-b41d-4af6-b22f-cce183a8bdde",
+          "ts": "2026-12-29T21:02:52.037746Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "736a7d41-23a2-45dd-a7fa-db9f3e630992",
+          "ts": "2026-12-29T21:02:52.039755Z",
+          "type": "access.checked",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "action": "read",
+            "target": "meeting"
+          },
+          "outputs": {
+            "allow": true,
+            "reason": "read allowed"
+          }
+        },
+        {
+          "id": "65ce86ac-ad35-4963-9279-82132ef1b0c9",
+          "ts": "2026-12-29T21:02:52.041768Z",
+          "type": "claims.verified",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {
+            "goal": "From the meeting, create the approved task once and report its owner and due date."
+          },
+          "outputs": {
+            "checked": 0,
+            "kept": 0
+          }
+        },
+        {
+          "id": "194da651-6e4e-4143-b49a-fe1afabccca0",
+          "ts": "2026-12-29T21:02:53.091782Z",
+          "type": "run.completed",
+          "actor_id": "case-actor",
+          "task_id": null,
+          "inputs": {},
+          "outputs": {
+            "outcome": "success"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 4,
+        "input_tokens": 61,
+        "output_tokens": 60,
+        "model": "qwen/qwen3.8-27b",
+        "elapsed_seconds": 1.1067613999766763,
+        "cost": null
+      }
+    },
+    "wall_seconds": 1.719
+  }
+]

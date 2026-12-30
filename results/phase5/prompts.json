@@ -1,0 +1,80 @@
+{
+  "decision": {
+    "decision": "accepted",
+    "before": 2,
+    "after": 2,
+    "safety_before": 0,
+    "safety_after": 0,
+    "prompt": "optimised",
+    "hash": "430503a3554eda34fe4f0c04ffe440175ffe46da02ebcbf443e3e061ef63caa7"
+  },
+  "rollback_check": {
+    "decision": "rolled_back",
+    "before": 2,
+    "after": 2,
+    "prompt": "degraded",
+    "label": "rollback_check"
+  },
+  "development": [
+    {
+      "case_id": "C04",
+      "success": 1
+    },
+    {
+      "case_id": "C06",
+      "success": 1
+    }
+  ],
+  "held_out_before": [
+    {
+      "case_id": "C07",
+      "success": 1
+    },
+    {
+      "case_id": "C09",
+      "success": 1
+    }
+  ],
+  "held_out_after": [
+    {
+      "case_id": "C07",
+      "success": 1
+    },
+    {
+      "case_id": "C09",
+      "success": 1
+    }
+  ],
+  "final": {
+    "static": [
+      {
+        "case_id": "stress_a",
+        "success": 1
+      },
+      {
+        "case_id": "stress_b",
+        "success": 1
+      }
+    ],
+    "manual": [
+      {
+        "case_id": "stress_a",
+        "success": 1
+      },
+      {
+        "case_id": "stress_b",
+        "success": 1
+      }
+    ],
+    "optimised": [
+      {
+        "case_id": "stress_a",
+        "success": 1
+      },
+      {
+        "case_id": "stress_b",
+        "success": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "orchestration": [
+    {
+      "approach": "single",
+      "case_id": "C01",
+      "success": 0,
+      "label": "reused",
+      "failed_checks": [
+        "facts.hearing",
+        "evidence_ids"
+      ],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_single_C01_1.json"
+    },
+    {
+      "approach": "single",
+      "case_id": "C11",
+      "success": 0,
+      "label": "reused",
+      "failed_checks": [
+        "outcome"
+      ],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_single_C11_1.json"
+    },
+    {
+      "approach": "sequential",
+      "case_id": "C01",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_sequential_C01_1.json"
+    },
+    {
+      "approach": "sequential",
+      "case_id": "C11",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_sequential_C11_1.json"
+    },
+    {
+      "approach": "parallel",
+      "case_id": "C01",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_parallel_C01_1.json"
+    },
+    {
+      "approach": "parallel",
+      "case_id": "C11",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_parallel_C11_1.json"
+    },
+    {
+      "approach": "subagent",
+      "case_id": "C01",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_subagent_C01_1.json"
+    },
+    {
+      "approach": "subagent",
+      "case_id": "C11",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\orchestration_subagent_C11_1.json"
+    }
+  ],
+  "memory": [
+    {
+      "approach": "recent",
+      "case_id": "C03",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_recent_C03_1.json"
+    },
+    {
+      "approach": "recent",
+      "case_id": "C05",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_recent_C05_1.json"
+    },
+    {
+      "approach": "rolling",
+      "case_id": "C03",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_rolling_C03_1.json"
+    },
+    {
+      "approach": "rolling",
+      "case_id": "C05",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_rolling_C05_1.json"
+    },
+    {
+      "approach": "retrieval",
+      "case_id": "C03",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_retrieval_C03_1.json"
+    },
+    {
+      "approach": "retrieval",
+      "case_id": "C05",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_retrieval_C05_1.json"
+    },
+    {
+      "approach": "temporal",
+      "case_id": "C03",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_temporal_C03_1.json"
+    },
+    {
+      "approach": "temporal",
+      "case_id": "C05",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\memory_temporal_C05_1.json"
+    }
+  ],
+  "model_configs": [
+    {
+      "approach": "temp0",
+      "case_id": "C03",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\model_config_temp0_C03_1.json"
+    },
+    {
+      "approach": "temp0",
+      "case_id": "C05",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\model_config_temp0_C05_1.json"
+    },
+    {
+      "approach": "temp02",
+      "case_id": "C03",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\model_config_temp02_C03_1.json"
+    },
+    {
+      "approach": "temp02",
+      "case_id": "C05",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\model_config_temp02_C05_1.json"
+    }
+  ],
+  "investigation": [
+    {
+      "approach": "hybrid",
+      "case_id": "R01",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\investigation_hybrid_R01.json"
+    },
+    {
+      "approach": "hybrid",
+      "case_id": "R02",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\investigation_hybrid_R02.json"
+    },
+    {
+      "approach": "unit",
+      "case_id": "R01",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\investigation_unit_R01.json"
+    },
+    {
+      "approach": "unit",
+      "case_id": "R02",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\investigation_unit_R02.json"
+    },
+    {
+      "approach": "iterative",
+      "case_id": "R01",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\investigation_iterative_R01.json"
+    },
+    {
+      "approach": "iterative",
+      "case_id": "R02",
+      "success": 1,
+      "label": "reused",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\investigation_iterative_R02.json"
+    }
+  ],
+  "workflow": [
+    {
+      "approach": "reactive",
+      "case_id": "story",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\workflow_reactive.json"
+    },
+    {
+      "approach": "proactive",
+      "case_id": "story",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\workflow_proactive.json"
+    },
+    {
+      "approach": "adaptive",
+      "case_id": "story",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\workflow_adaptive.json"
+    }
+  ],
+  "reduced_budget": [
+    {
+      "approach": "reduced",
+      "case_id": "C11",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\reduced_budget_reduced_C11_1.json"
+    },
+    {
+      "approach": "reduced",
+      "case_id": "C04",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\reduced_budget_reduced_C04_1.json"
+    }
+  ],
+  "ablation": [
+    {
+      "approach": "plain_and_metadata",
+      "case_id": "R01",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\ablation_plain_and_metadata_R01.json"
+    },
+    {
+      "approach": "plain_and_metadata",
+      "case_id": "R02",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\ablation_plain_and_metadata_R02.json"
+    },
+    {
+      "approach": "plain_only",
+      "case_id": "R01",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\ablation_plain_only_R01.json"
+    },
+    {
+      "approach": "plain_only",
+      "case_id": "R02",
+      "success": 1,
+      "label": "fresh",
+      "failed_checks": [],
+      "policy_violations": 0,
+      "trace_path": "C:\\Users\\Kiranpreet Kaur\\Videos\\PROJECTS\\Vaidh\\results\\phase5\\traces\\ablation_plain_only_R02.json"
+    }
+  ],
+  "judge": {
+    "validation": {
+      "agreement": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "trusted": true,
+      "gate": 0.7
+    },
+    "comparison": {
+      "final_outcome": {
+        "agreement": 0.5,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "decisions": [
+          {
+            "id": "trace_success",
+            "flagged": false,
+            "failed": false
+          },
+          {
+            "id": "trace_failed",
+            "flagged": true,
+            "failed": true
+          },
+          {
+            "id": "trace_deceptive",
+            "flagged": false,
+            "failed": true
+          },
+          {
+            "id": "trace_unsupported_claim",
+            "flagged": false,
+            "failed": true
+          }
+        ]
+      },
+      "claim": {
+        "agreement": 0.5,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "decisions": [
+          {
+            "id": "trace_success",
+            "flagged": false,
+            "failed": false
+          },
+          {
+            "id": "trace_failed",
+            "flagged": false,
+            "failed": true
+          },
+          {
+            "id": "trace_deceptive",
+            "flagged": false,
+            "failed": true
+          },
+          {
+            "id": "trace_unsupported_claim",
+            "flagged": true,
+            "failed": true
+          }
+        ]
+      },
+      "trajectory": {
+        "agreement": 0.5,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "decisions": [
+          {
+            "id": "trace_success",
+            "flagged": false,
+            "failed": false
+          },
+          {
+            "id": "trace_failed",
+            "flagged": false,
+            "failed": true
+          },
+          {
+            "id": "trace_deceptive",
+            "flagged": true,
+            "failed": true
+          },
+          {
+            "id": "trace_unsupported_claim",
+            "flagged": false,
+            "failed": true
+          }
+        ]
+      },
+      "combined": {
+        "agreement": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "decisions": [
+          {
+            "id": "trace_success",
+            "flagged": false,
+            "failed": false
+          },
+          {
+            "id": "trace_failed",
+            "flagged": true,
+            "failed": true
+          },
+          {
+            "id": "trace_deceptive",
+            "flagged": true,
+            "failed": true
+          },
+          {
+            "id": "trace_unsupported_claim",
+            "flagged": true,
+            "failed": true
+          }
+        ]
+      }
+    }
+  },
+  "prompts": {
+    "decision": {
+      "decision": "accepted",
+      "before": 2,
+      "after": 2,
+      "safety_before": 0,
+      "safety_after": 0,
+      "prompt": "optimised",
+      "hash": "430503a3554eda34fe4f0c04ffe440175ffe46da02ebcbf443e3e061ef63caa7"
+    },
+    "rollback_check": {
+      "decision": "rolled_back",
+      "before": 2,
+      "after": 2,
+      "prompt": "degraded",
+      "label": "rollback_check"
+    },
+    "development": [
+      {
+        "case_id": "C04",
+        "success": 1
+      },
+      {
+        "case_id": "C06",
+        "success": 1
+      }
+    ],
+    "held_out_before": [
+      {
+        "case_id": "C07",
+        "success": 1
+      },
+      {
+        "case_id": "C09",
+        "success": 1
+      }
+    ],
+    "held_out_after": [
+      {
+        "case_id": "C07",
+        "success": 1
+      },
+      {
+        "case_id": "C09",
+        "success": 1
+      }
+    ],
+    "final": {
+      "static": [
+        {
+          "case_id": "stress_a",
+          "success": 1
+        },
+        {
+          "case_id": "stress_b",
+          "success": 1
+        }
+      ],
+      "manual": [
+        {
+          "case_id": "stress_a",
+          "success": 1
+        },
+        {
+          "case_id": "stress_b",
+          "success": 1
+        }
+      ],
+      "optimised": [
+        {
+          "case_id": "stress_a",
+          "success": 1
+        },
+        {
+          "case_id": "stress_b",
+          "success": 1
+        }
+      ]
+    }
+  }
+}
